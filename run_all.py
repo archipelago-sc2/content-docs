@@ -19,7 +19,13 @@ if __name__ == '__main__':
     paths.icon_paths = 'data/beta_icon_paths.json'
     paths.icon_manifest = 'data/beta_icon_manifest.json'
     paths.item_data = 'data/beta_item_data.json'
+    paths.item_groups = 'data/beta_item_groups.json'
+    paths.mission_data = 'data/beta_mission_data.json'
+    paths.mission_groups = 'data/beta_mission_groups.json'
+
     paths.items_html = 'betaitems.html'
+    paths.item_groups_html = 'betaitemgroups.html'
+    paths.mission_groups_html = 'betamissiongroups.html'
 
     current_dir = os.path.abspath(os.path.dirname(__file__))
     env = os.environ
@@ -35,7 +41,9 @@ if __name__ == '__main__':
         assert not return_code
     return_code = subprocess.call([python_binary, '-m', 'scripts.export_item_data', paths.item_data, paths.item_groups], env=env)
     assert not return_code
-    return_code = subprocess.call([python_binary, '-m', 'scripts.export_mission_data'], env=env)
+    return_code = subprocess.call([
+        python_binary, '-m', 'scripts.export_mission_data', paths.mission_groups, paths.mission_data,
+    ], env=env)
     assert not return_code
     if FAST:
         return_code = subprocess.call([python_binary, '-m', 'scripts.clean', 'r'], env=env, cwd=workspace['ap_files'])

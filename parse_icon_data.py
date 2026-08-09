@@ -150,6 +150,7 @@ def parse_galaxy_file(galaxy_path: str) -> Dict[ItemId, List[GalaxyItem]]:
     # Multi-unlock overrides
     unlocked_times["AP_HiveMindEmulator", None] = 1
     unlocked_times["AP_PsiDisruptor", None] = 1
+    unlocked_times["AP_MothershipPurifierPowerSource", None] = 1
     for function, category in function_to_category.items():
         unlocks = function_unlocks[function]
         unlocks = [u for u in unlocks if unlocked_times[u.name, u.index] == 1]
@@ -463,7 +464,10 @@ def parse_combined_requirement_data(requirement_data_path: str, requirement_node
             if current_requirement: assert current_requirement[1] == match.group(1)
             current_requirement = ()
         elif match := re.match(count_pattern, line):
-            assert current_requirement, f'Error on line {line_number}: found count outside requirement'
+            assert current_requirement, (
+                f'Error on line {line_number} of {os.path.basename(requirement_node_data_path)}: '
+                'found count outside requirement'
+            )
             if current_requirement[1] != UPGRADE:
                 continue
             assert current_requirement[0] not in requirement_node_to_upgrade, f"{current_requirement[0]} is already associated with an upgrade"
@@ -641,4 +645,4 @@ def main(paths: Paths):
 
 if __name__ == '__main__':
     main(Paths())
-    
+

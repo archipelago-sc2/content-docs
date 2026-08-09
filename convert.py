@@ -53,9 +53,10 @@ def main(paths: Paths, fast: bool = True) -> None:
         filenames = [os.path.basename(x) for x in locations]
         stems = [os.path.splitext(x)[0] for x in filenames]
         for location, filename, stem in zip(locations, filenames, stems):
+            filename = filename.replace('&amp;', '&')
             if location.lower().startswith('ap'):
                 target_dir = ORIGINAL_DIR
-                assets_dir = f'{mod_dir}/Mods/ArchipelagoPlayer.SC2Mod/Base.SC2Assets'
+                assets_dir = f'{mod_dir}/Mods/ArchipelagoAssets.SC2Mod/Base.SC2Assets'
                 source_path = f'{assets_dir}/{location}'
                 source_cased_path = list(Path(assets_dir).glob(location, case_sensitive=False))
             else:
@@ -71,7 +72,7 @@ def main(paths: Paths, fast: bool = True) -> None:
                 skipped += 1
                 if verbose: print(f'Skipping {target_path} as it is already converted')
             else:
-                retval = subprocess.call(f'convert "{source_cased_path[0]}" -define png:exclude-chunk=date,time {target_path}', shell=True)
+                retval = subprocess.call(f'convert "{source_cased_path[0]}" -define png:exclude-chunk=date,time "{target_path}"', shell=True)
                 if retval:
                     failures += 1
                     print(f'magick returned non-zero value {retval} trying to convert {source_path}')

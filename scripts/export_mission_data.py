@@ -6,6 +6,7 @@ from worlds.sc2 import mission_groups, mission_tables
 
 if __name__ == '__main__':
     import json
+    import sys
     group_data = {
         mission_group_name: mission_groups.mission_groups[mission_group_name]
         for mission_group_name in sorted(mission_groups.MissionGroupNames.get_all_group_names())
@@ -21,7 +22,9 @@ if __name__ == '__main__':
         }
         for mission in mission_tables.SC2Mission
     }
-    with open('data/mission_groups.json', 'w') as fp:
+    mission_groups_file = sys.argv[1]
+    mission_data_file = sys.argv[2]
+    with open(mission_groups_file, 'w') as fp:
         json.dump(group_data, fp, indent=2)
-    with open('data/mission_data.json', 'w') as fp:
+    with open(mission_data_file, 'w') as fp:
         json.dump(mission_data, fp, indent=2)
