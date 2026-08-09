@@ -114,7 +114,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Durable support flyer. Loaded with strong anti-capital air missiles. \nCan switch into Assault Mode to attack ground units."
+    "description": "Durable support flyer. Loaded with strong anti-capital air missiles.\nCan switch into Assault Mode to attack ground units."
   },
   "Banshee": {
     "type": "Unit",
@@ -150,7 +150,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Infiltration unit. Can use Ultrasonic Pulse, Psionic Lash, and Cloak. \nCan also call down Tactical Nukes."
+    "description": "Infiltration unit. Can use Ultrasonic Pulse, Psionic Lash, and Cloak.\nCan also call down Tactical Nukes."
   },
   "Thor": {
     "type": "Unit",
@@ -168,7 +168,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Artillery fighter. Loaded with missiles that deal area damage to enemy air targets. \nCan switch into Defender Mode to provide siege support."
+    "description": "Artillery fighter. Loaded with missiles that deal area damage to enemy air targets.\nCan switch into Defender Mode to provide siege support."
   },
   "Valkyrie": {
     "type": "Unit",
@@ -177,7 +177,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Advanced anti-aircraft fighter. \nAble to use cluster missiles that deal area damage to air targets."
+    "description": "Advanced anti-aircraft fighter.\nAble to use cluster missiles that deal area damage to air targets."
   },
   "Widow Mine": {
     "type": "Unit",
@@ -186,7 +186,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Robotic mine. Launches missiles at nearby enemy units while burrowed. \nAttacks deal splash damage in a small area around the target. \nWidow Mine is revealed when Sentinel Missile is on cooldown."
+    "description": "Robotic mine. Launches missiles at nearby enemy units while burrowed.\nAttacks deal splash damage in a small area around the target.\nWidow Mine is revealed when Sentinel Missile is on cooldown."
   },
   "Cyclone": {
     "type": "Unit",
@@ -222,7 +222,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "General-purpose infantry. Can be outfitted with weapons for different combat situations."
+    "description": "General-purpose infantry. Can be outfitted with a B-2 High-Cal LMG, effective against all units.\nCan equip other weapons for different combat situations, if available."
   },
   "Pride of Augustgrad": {
     "type": "Unit",
@@ -240,7 +240,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Durable Royal Guard support flyer. Loaded with strong anti-capital air missiles. \nCan switch into Assault Mode to attack ground units."
+    "description": "Durable Royal Guard support flyer. Loaded with strong anti-capital air missiles.\nCan switch into Assault Mode to attack ground units."
   },
   "Shock Division": {
     "type": "Unit 2",
@@ -276,7 +276,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Royal Guard specialist. Can use Pyrokinetic Immolation and EMP Blast abilities. Can call down Tactical missiles."
+    "description": "Royal Guard specialist. Can use Pyrokinetic Immolation and EMP Blast abilities.\nCan call down Tactical missiles."
   },
   "Son of Korhal": {
     "type": "Unit 2",
@@ -312,7 +312,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Royal Guard artillery fighter. Loaded with missiles that deal area damage to enemy air targets. \nCan switch into Defender Mode to provide siege support."
+    "description": "Royal Guard artillery fighter. Loaded with missiles that deal area damage to enemy air targets.\nCan switch into Defender Mode to provide siege support."
   },
   "Night Hawk": {
     "type": "Unit 2",
@@ -512,14 +512,14 @@
     "parent": null,
     "description": "Deprecated. Replaced by Scanner Sweep, MULE, and Orbital Module (Planetary Fortress)\nLevel 1: Allows Command Centers to use Scanner Sweep and Calldown: MULE abilities.\nLevel 2: Orbital Command abilities work even in Planetary Fortress mode."
   },
-  "Progressive Stimpack (Marine)": {
-    "type": "Progressive",
+  "Stimpack (Marine)": {
+    "type": "Armory 8",
     "number": 0,
     "race": "TERRAN",
     "classification": "progression",
-    "quantity": 2,
+    "quantity": 1,
     "parent": "Marine",
-    "description": "Level 1: Stimpack: Increases unit movement and attack speed for 15 seconds. Injures the unit for 10 life.\nLevel 2: Super Stimpack: Instead of injuring the unit, heals the unit for 30 life instead."
+    "description": "Increases unit movement and attack speed for 15 seconds. Injures the unit for 10 life.\nCombines with Medpack into Super Stimpack."
   },
   "Combat Shield (Marine)": {
     "type": "Armory 1",
@@ -606,7 +606,7 @@
     "type": "Armory 1",
     "number": 18,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Cyclone",
     "description": "Increases Cyclone Lock-On damage."
@@ -674,14 +674,14 @@
     "parent": "Medic",
     "description": "Reduces Medic cost by 25 minerals, 25 gas, and 1 supply."
   },
-  "Progressive Stimpack (Firebat)": {
-    "type": "Progressive",
-    "number": 6,
+  "Stimpack (Firebat)": {
+    "type": "Armory 8",
+    "number": 2,
     "race": "TERRAN",
     "classification": "progression",
-    "quantity": 2,
+    "quantity": 1,
     "parent": "Firebat",
-    "description": "Level 1: Stimpack: Increases unit movement and attack speed for 15 seconds. Injures the unit for 20 life.\nLevel 2: Super Stimpack: Instead of injuring the unit, heals the unit for 60 life instead."
+    "description": "Increases unit movement and attack speed for 15 seconds. Injures the unit for 20 life.\nCombines with Medpack into Super Stimpack."
   },
   "Resource Efficiency (Firebat)": {
     "type": "Armory 1",
@@ -692,14 +692,14 @@
     "parent": "Firebat",
     "description": "Reduces Firebat cost by 50 minerals and 1 supply."
   },
-  "Progressive Stimpack (Marauder)": {
-    "type": "Progressive",
-    "number": 8,
+  "Stimpack (Marauder)": {
+    "type": "Armory 8",
+    "number": 1,
     "race": "TERRAN",
     "classification": "useful",
-    "quantity": 2,
+    "quantity": 1,
     "parent": "Marauder",
-    "description": "Level 1: Stimpack: Increases unit movement and attack speed for 15 seconds. Injures the unit for 20 life.\nLevel 2: Super Stimpack: Instead of injuring the unit, heals the unit for 60 life instead."
+    "description": "Increases unit movement and attack speed for 15 seconds. Injures the unit for 20 life.\nCombines with Medpack into Super Stimpack."
   },
   "Laser Targeting System (Marauder)": {
     "type": "Armory 1",
@@ -717,7 +717,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Marauder",
-    "description": "Deals 20 damage to target unit. Autocast on attack with a cooldown."
+    "description": "Deals 50 damage to target unit. Autocast on attack with a cooldown."
   },
   "Internal Tech Module (Marauder)": {
     "type": "Armory 1",
@@ -800,13 +800,13 @@
     "parent": "Reaper",
     "description": "Allows the Reaper to fly for 10 seconds.\nWhile flying, the Reaper can attack air units."
   },
-  "Infernal Plating (Hellion)": {
+  "Infernal Plating (Hellion/Hellbat)": {
     "type": "Armory 2",
     "number": 7,
     "race": "TERRAN",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Hellion",
+    "parent": "Hellion or Hellbat Aspect",
     "description": "Increases Hellion and Hellbat armor by 2."
   },
   "Jerry-Rigged Patchup (Vulture)": {
@@ -890,14 +890,14 @@
     "parent": "Medivac",
     "description": "Medivacs get 100 shields."
   },
-  "Progressive Stimpack (Reaper)": {
-    "type": "Progressive",
-    "number": 10,
+  "Stimpack (Reaper)": {
+    "type": "Armory 8",
+    "number": 3,
     "race": "TERRAN",
     "classification": "useful",
-    "quantity": 2,
+    "quantity": 1,
     "parent": "Reaper",
-    "description": "Level 1: Stimpack: Increases unit movement and attack speed for 15 seconds. Injures the unit for 10 life.\nLevel 2: Super Stimpack: Instead of injuring the unit, heals the unit for 30 life instead."
+    "description": "Increases unit movement and attack speed for 15 seconds. Injures the unit for 10 life.\nCombines with Medpack into Super Stimpack."
   },
   "Laser Targeting System (Reaper)": {
     "type": "Armory 2",
@@ -941,8 +941,8 @@
     "race": "TERRAN",
     "classification": "progression",
     "quantity": 1,
-    "parent": "Hellion",
-    "description": "Allows Hellions to transform into Hellbats."
+    "parent": null,
+    "description": "Allows building Hellbats. Allows Hellions to transform into Hellbats."
   },
   "Smart Servos (Hellion)": {
     "type": "Armory 2",
@@ -953,32 +953,32 @@
     "parent": "Hellion",
     "description": "Transforms faster between modes. Hellions can attack while moving."
   },
-  "Optimized Logistics (Hellion)": {
+  "Optimized Logistics (Hellion/Hellbat)": {
     "type": "Armory 2",
     "number": 23,
     "race": "TERRAN",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Hellion",
-    "description": "Increases Hellion training speed."
+    "parent": "Hellion or Hellbat Aspect",
+    "description": "Increases Hellion and Hellbat training speed."
   },
-  "Jump Jets (Hellion)": {
+  "Jump Jets (Hellion/Hellbat)": {
     "type": "Armory 2",
     "number": 24,
     "race": "TERRAN",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Hellion",
+    "parent": "Hellion or Hellbat Aspect",
     "description": "Increases movement speed in Hellion mode.\nIn Hellbat mode, launches the Hellbat toward enemy ground units and briefly stuns them."
   },
-  "Progressive Stimpack (Hellion)": {
-    "type": "Progressive",
-    "number": 12,
+  "Stimpack (Hellion/Hellbat)": {
+    "type": "Armory 8",
+    "number": 4,
     "race": "TERRAN",
     "classification": "useful",
-    "quantity": 2,
-    "parent": "Hellion",
-    "description": "Level 1: Stimpack: Increases unit movement and attack speed for 15 seconds. Injures the unit for 20 life.\nLevel 2: Super Stimpack: Instead of injuring the unit, heals the unit for 60 life instead."
+    "quantity": 1,
+    "parent": "Hellion or Hellbat Aspect",
+    "description": "Increases unit movement and attack speed for 15 seconds. Injures the unit for 20 life.\nCombines with Medpack into Super Stimpack."
   },
   "Ion Thrusters (Vulture)": {
     "type": "Armory 2",
@@ -1041,7 +1041,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Diamondback",
-    "description": "While not attacking, the Diamondback charges its weapon. \nThe next attack does 10 additional damage."
+    "description": "While not attacking, the Diamondback charges its weapon.\nThe next attack does 10 additional damage."
   },
   "Resource Efficiency (Diamondback)": {
     "type": "Armory 3",
@@ -1059,7 +1059,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Siege Tank",
-    "description": "Repositions Siege Tank to a target location. \nCan be used in either mode and to jump up and down cliffs. "
+    "description": "Repositions Siege Tank to a target location.\nCan be used in either mode and to jump up and down cliffs."
   },
   "Spider Mines (Siege Tank)": {
     "type": "Armory 3",
@@ -1068,7 +1068,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Siege Tank",
-    "description": "Allows Siege Tanks to lay Spider Mines. \nLays 3 Spider Mines at once. 3 charges."
+    "description": "Allows Siege Tanks to lay Spider Mines. Lays 3 Spider Mines at once. 3 charges."
   },
   "Smart Servos (Siege Tank)": {
     "type": "Armory 3",
@@ -1086,7 +1086,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Siege Tank",
-    "description": "Increases the Siege Tank's attack range by 1 every 3 seconds while in Siege Mode, \nup to a maximum of 5 additional range."
+    "description": "Increases the Siege Tank's attack range by 1 every 3 seconds while in Siege Mode,\nup to a maximum of 5 additional range."
   },
   "Laser Targeting System (Siege Tank)": {
     "type": "Armory 3",
@@ -1266,7 +1266,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Medivac",
-    "description": "Slightly increases Medivac movement speed.\nReduces Medivac's Afterburners ability cooldown."
+    "description": "Slightly increases Medivac movement speed. Reduces Medivac's Afterburners ability cooldown."
   },
   "Behemoth Reactor (Battlecruiser)": {
     "type": "Armory 6",
@@ -1349,14 +1349,14 @@
     "parent": "Hellion",
     "description": "Doubles the width of the Hellion's flame attack."
   },
-  "Thermite Filaments (Hellion)": {
+  "Thermite Filaments (Hellion/Hellbat)": {
     "type": "Armory 3",
     "number": 17,
     "race": "TERRAN",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Hellion",
-    "description": "Hellions do an additional 10 damage to Light Armor."
+    "parent": "Hellion or Hellbat Aspect",
+    "description": "Hellions and Hellbats do an additional 10 damage to Light Armor."
   },
   "Cerberus Mine (Spider Mine)": {
     "type": "Armory 3",
@@ -1524,7 +1524,7 @@
     "type": "Armory 4",
     "number": 2,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression_skip_balancing",
     "quantity": 1,
     "parent": "Ghost",
     "description": "Increases Ghost sight range by 3 and attack range by 2."
@@ -1601,14 +1601,14 @@
     "parent": "Widow Mine",
     "description": "Allows Widow Mines to burrow and unburrow faster."
   },
-  "Concealment (Widow Mine)": {
+  "Lingering Concealment (Widow Mine)": {
     "type": "Armory 4",
     "number": 10,
     "race": "TERRAN",
     "classification": "progression",
     "quantity": 1,
     "parent": "Widow Mine",
-    "description": "Burrowed Widow Mines are no longer revealed when the Sentinel Missile is on cooldown."
+    "description": "Widow Mines stay cloaked for 10s after unburrowing."
   },
   "Advanced Cloaking Field (Medivac)": {
     "type": "Armory 4",
@@ -1641,7 +1641,7 @@
     "type": "Armory 4",
     "number": 14,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Wraith",
     "description": "Reduces Wraith cost by 50 gas."
@@ -1704,7 +1704,7 @@
     "type": "Armory 4",
     "number": 21,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Ghost",
     "description": "Reduces Ghost cost by 25 minerals and 25 gas."
@@ -1713,7 +1713,7 @@
     "type": "Armory 4",
     "number": 22,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Spectre",
     "description": "Reduces Spectre cost by 25 minerals and 25 gas."
@@ -1785,7 +1785,7 @@
     "type": "Armory 5",
     "number": 0,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Cyclone",
     "description": "Reduces Cyclone cost by 25 minerals, 50 gas, and 1 supply."
@@ -1842,7 +1842,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Battlecruiser",
-    "description": "Battlecruisers can attack while moving, \ndo the same damage to both ground and air targets, and fire faster."
+    "description": "Battlecruisers can attack while moving,\ndo the same damage to both ground and air targets, and fire faster."
   },
   "Optimized Logistics (Battlecruiser)": {
     "type": "Armory 5",
@@ -1869,7 +1869,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Ghost",
-    "description": "Spell. Does 100 damage to shields and drains all energy from units in the targeted area. \nCloaked units hit by EMP are revealed for a short time."
+    "description": "Spell. Does 100 damage to shields and drains all energy from units in the targeted area.\nCloaked units hit by EMP are revealed for a short time."
   },
   "Lockdown (Ghost)": {
     "type": "Armory 5",
@@ -1884,7 +1884,7 @@
     "type": "Armory 5",
     "number": 11,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression_skip_balancing",
     "quantity": 1,
     "parent": "Spectre",
     "description": "Spectres do additional damage to armored targets."
@@ -1992,7 +1992,7 @@
     "type": "Armory 5",
     "number": 22,
     "race": "TERRAN",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Cyclone",
     "description": "The first 12 shots of Lock On are fired more quickly."
@@ -2562,7 +2562,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Unlocks the Hive Mind Emulator defensive structure, and allows it to permanently Mind Control Zerg units."
+    "description": "Unlocks the Hive Mind Emulator defensive structure.\nAllows it to permanently Mind Control Zerg units."
   },
   "Psi Disrupter": {
     "type": "Laboratory",
@@ -2571,7 +2571,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Unlocks the Psi Disrupter defensive structure, and allows it to slow the attack and movement speeds of all nearby Zerg units."
+    "description": "Unlocks the Psi Disrupter defensive structure.\nAllows it to slow the attack and movement speeds of all nearby Zerg units."
   },
   "Structure Armor (Terran)": {
     "type": "Laboratory",
@@ -2634,7 +2634,7 @@
     "classification": "progression",
     "quantity": 2,
     "parent": "Terran Mercenaries",
-    "description": "At level 1, you can request one Mercenary unit immediately at the start of a mission. Level 2 allows you to calldown 3 Mercenary units immediately."
+    "description": "Level 1: You can request one Mercenary unit immediately at the start of a mission.\nLevel 2: Request up to 3 Mercenary units immediately."
   },
   "Rapid Reinforcement (Terran)": {
     "type": "Laboratory",
@@ -2661,7 +2661,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Unlocks the Psi Disrupter defensive structure, and allows it to slow the attack and movement speeds of all nearby Terran units."
+    "description": "Unlocks the Psi Disrupter defensive structure.\nAllows it to slow the attack and movement speeds of all nearby Terran units."
   },
   "Psi Screen (Psi Disrupter)": {
     "type": "Laboratory",
@@ -2670,7 +2670,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Unlocks the Psi Disrupter defensive structure, and allows it to slow the attack and movement speeds of all nearby Protoss units."
+    "description": "Unlocks the Psi Disrupter defensive structure.\nAllows it to slow the attack and movement speeds of all nearby Protoss units."
   },
   "Argus Amplifier (Hive Mind Emulator)": {
     "type": "Laboratory",
@@ -2679,7 +2679,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Unlocks the Hive Mind Emulator defensive structure, and allows it to permanently Mind Control Protoss units."
+    "description": "Unlocks the Hive Mind Emulator defensive structure.\nAllows it to permanently Mind Control Protoss units."
   },
   "Psi Indoctrinator (Hive Mind Emulator)": {
     "type": "Laboratory",
@@ -2688,7 +2688,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Unlocks the Hive Mind Emulator defensive structure, and allows it to permanently Mind Control Terran units."
+    "description": "Unlocks the Hive Mind Emulator defensive structure.\nAllows it to permanently Mind Control Terran units."
   },
   "Signal Beacon (Terran)": {
     "type": "Laboratory",
@@ -2698,6 +2698,24 @@
     "quantity": 1,
     "parent": "Terran Mercenaries",
     "description": "Terran Mercenary Calldowns are instantly deployed on rally point."
+  },
+  "Juggernaut Thrusters (Terran)": {
+    "type": "Laboratory",
+    "number": 25,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Increases the movement speed of flying Terran buildings."
+  },
+  "Covert Stocks (Supply Depot)": {
+    "type": "Laboratory",
+    "number": 26,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Supply Depots are cloaked while lowered."
   },
   "Tactical Jump (Science Vessel)": {
     "type": "Armory 7",
@@ -2762,14 +2780,14 @@
     "parent": "Emperor's Shadow",
     "description": "Tactical Missile Strikes no longer need to be channeled."
   },
-  "B-2 High-Cal LMG (Dominion Trooper)": {
+  "B-2 Assault Modification (Dominion Trooper)": {
     "type": "Armory 7",
     "number": 11,
     "race": "TERRAN",
     "classification": "useful",
     "quantity": 1,
     "parent": "Dominion Trooper",
-    "description": "Allows the Troopers to arm with a more powerful weapon, effective against all unit types."
+    "description": "Equipping the B-2 High-Cal LMG increases life by 10 and damage by an additional 2."
   },
   "Hailstorm Launcher (Dominion Trooper)": {
     "type": "Armory 7",
@@ -2870,6 +2888,240 @@
     "parent": "Spectre",
     "description": "Reduces Spectre cost by 100 minerals, 50 gas, and 1 supply."
   },
+  "Brawler Configuration (Warhound)": {
+    "type": "Armory 7",
+    "number": 23,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Warhound",
+    "description": "Allows Warhounds to enter Brawler mode.\nGrants damage reduction and a stronger melee attack.\nDeactivates the Railgun."
+  },
+  "Jump Jets (Warhound)": {
+    "type": "Armory 7",
+    "number": 24,
+    "race": "TERRAN",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Warhound",
+    "description": "Allows Warhounds to jump towards enemies.\nSlows nearby enemies on impact."
+  },
+  "Resourceful (SCV)": {
+    "type": "Armory 7",
+    "number": 25,
+    "race": "TERRAN",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "SCV repairs no longer cost resources."
+  },
+  "Cauterizer (SCV)": {
+    "type": "Armory 7",
+    "number": 26,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Allows SCVs to repair non-mechanical units."
+  },
+  "Tactical Jump (Command Center)": {
+    "type": "Armory 7",
+    "number": 27,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Allows a flying Command Center to warp to a target location anywhere on the map."
+  },
+  "Emergency Provisions (Bunker)": {
+    "type": "Armory 7",
+    "number": 28,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Bunker",
+    "description": "Units loaded into Bunkers no longer use supply."
+  },
+  "Psychic Enhancers (Emperor's Shadow)": {
+    "type": "Armory 7",
+    "number": 29,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Emperor's Shadow",
+    "description": "Reduces the energy cost and cooldown of EMP Blast and Pyrokinetic Immolation."
+  },
+  "Medpack (Marine)": {
+    "type": "Armory 8",
+    "number": 5,
+    "race": "TERRAN",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Marine",
+    "description": "Heals the unit for 30 life over 2 seconds.\nCombines with Stimpack into Super Stimpack."
+  },
+  "Medpack (Marauder)": {
+    "type": "Armory 8",
+    "number": 6,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Marauder",
+    "description": "Heals the unit for 60 life over 2 seconds.\nCombines with Stimpack into Super Stimpack."
+  },
+  "Medpack (Firebat)": {
+    "type": "Armory 8",
+    "number": 7,
+    "race": "TERRAN",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Firebat",
+    "description": "Heals the unit for 60 life over 2 seconds.\nCombines with Stimpack into Super Stimpack."
+  },
+  "Medpack (Reaper)": {
+    "type": "Armory 8",
+    "number": 8,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Reaper",
+    "description": "Heals the unit for 30 life over 2 seconds.\nCombines with Stimpack into Super Stimpack."
+  },
+  "Medpack (Hellion/Hellbat)": {
+    "type": "Armory 8",
+    "number": 9,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Hellion or Hellbat Aspect",
+    "description": "Heals the unit for 60 life over 2 seconds.\nCombines with Stimpack into Super Stimpack."
+  },
+  "K'areshi Phasing Suit (Emperor's Shadow)": {
+    "type": "Armory 8",
+    "number": 10,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Emperor's Shadow",
+    "description": "Labyrinth Cloak increases movement speed and lets Emperor's Shadows phase through units."
+  },
+  "Nemesis Rounds (Emperor's Shadow)": {
+    "type": "Armory 8",
+    "number": 11,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Emperor's Shadow",
+    "description": "EMP Blast and Pyrokinetic Immolation briefly boost Emperor's Shadow weapon damage."
+  },
+  "The Prodigal Son (Son of Korhal)": {
+    "type": "Armory 8",
+    "number": 12,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Son of Korhal",
+    "description": "Rank 3 Sons of Korhal gain extra stats, attack range, and the Heroic tag."
+  },
+  "Shield of the Dominion (Son of Korhal)": {
+    "type": "Armory 8",
+    "number": 13,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Son of Korhal",
+    "description": "Sons of Korhal gain 25 life."
+  },
+  "Build-A-Boom (Son of Korhal)": {
+    "type": "Armory 8",
+    "number": 14,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Son of Korhal",
+    "description": "Sons of Korhal start with and gain twice as many Spider Mines."
+  },
+  "Toss Spider Mine (Son of Korhal)": {
+    "type": "Armory 8",
+    "number": 15,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Son of Korhal",
+    "description": "Allows Rank 2 Sons of Korhal to throw Spider Mines at a target location."
+  },
+  "Royal Academy Degree (Field Response Theta)": {
+    "type": "Armory 8",
+    "number": 16,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Field Response Theta",
+    "description": "Field Response Thetas start at Rank 1."
+  },
+  "Hospice Care (Field Response Theta)": {
+    "type": "Armory 8",
+    "number": 17,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Field Response Theta",
+    "description": "Defensive Matrix restores life to affected units."
+  },
+  "Physical Therapy (Field Response Theta)": {
+    "type": "Armory 8",
+    "number": 18,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Field Response Theta",
+    "description": "Field Response Thetas grant armor to healed units and gain damage reduction while healing."
+  },
+  "Optical Restoration (Field Response Theta)": {
+    "type": "Armory 8",
+    "number": 19,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Field Response Theta",
+    "description": "Allows Field Response Thetas to cleanse nearby allies and temporarily boost their own vision."
+  },
+  "Incapacitator Shells (Aegis Guard)": {
+    "type": "Armory 8",
+    "number": 20,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aegis Guard",
+    "description": "Aegis Guard attacks slow enemy units."
+  },
+  "Addictive Supplements (Aegis Guard)": {
+    "type": "Armory 8",
+    "number": 21,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aegis Guard",
+    "description": "Aegis Guards gain limited early uses of High-Grade Stimpacks when reaching Ranks 1 and 2."
+  },
+  "Bolstered Barrier (Aegis Guard)": {
+    "type": "Armory 8",
+    "number": 22,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aegis Guard",
+    "description": "Aegis Guards' Aegis Barrier prevents 50 more damage and recharges 10 seconds faster."
+  },
+  "Sovereign Neosteel (Aegis Guard)": {
+    "type": "Armory 8",
+    "number": 23,
+    "race": "TERRAN",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aegis Guard",
+    "description": "Aegis Guards gain 60 life and an additional 15 life per rank."
+  },
   "Additional Starting Minerals": {
     "type": "Minerals",
     "number": -1,
@@ -2959,6 +3211,24 @@
     "quantity": 0,
     "parent": null,
     "description": "Trap Item. Decreases the maximum supply cap for all missions."
+  },
+  "Ghost Spawn Trap": {
+    "type": "Ghostspawntrap",
+    "number": 0,
+    "race": "ANY",
+    "classification": "trap",
+    "quantity": 5,
+    "parent": null,
+    "description": "Trap Item.\n\nCreates a Nuclear Silo building for an enemy player.\nThe Nuclear Silo periodically spawns Ghost attack waves,\nwhich will be able to use Nuclear Strikes.\nGhosts may use additional abilities, based on difficulty level.\n\nOnly works in build missions."
+  },
+  "Void Duplicate Trap": {
+    "type": "Voidduplicatetrap",
+    "number": 0,
+    "race": "ANY",
+    "classification": "trap",
+    "quantity": 5,
+    "parent": null,
+    "description": "Trap Item.\n\nIncreases the size of enemy attack waves.\nWave units are duplicated as Void Shades.\n+20% wave size per level, +100% wave size max."
   },
   "Ghost Visor (Nova Equipment)": {
     "type": "Nova Gear",
@@ -3309,7 +3579,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Long-range deployable base. Unable to load and unload units, but can generate Creep and Creep Tumors. Can also serve as a dropoff point for resources and can create Drones."
+    "description": "Long-range deployable base. Unable to load and unload units, but can generate Creep and Creep Tumors.\nCan also serve as a dropoff point for resources and can create Drones."
   },
   "Infested Siege Tank": {
     "type": "Unit",
@@ -3382,6 +3652,15 @@
     "quantity": 1,
     "parent": null,
     "description": "Grounded transport. Launches itself through the air, dealing damage and unloading cargo on impact."
+  },
+  "Hive Queen": {
+    "type": "Unit",
+    "number": 27,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Base defender and macro utility caster. Can use the Spawn Creep Tumor, Spawn Larvae, and Transfusion abilities. Moves very slowly off creep."
   },
   "Progressive Zerg Melee Attack": {
     "type": "Upgrade",
@@ -3621,7 +3900,7 @@
     "type": "Mutation 1",
     "number": 16,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Swarm Host",
     "description": "Swarm Hosts will spawn locusts 20% faster."
@@ -3686,7 +3965,7 @@
     "race": "ZERG",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Scourge",
+    "parent": "Any Scourge Source",
     "description": "Scourge will deal splash damage."
   },
   "Resource Efficiency (Scourge)": {
@@ -3702,9 +3981,9 @@
     "type": "Mutation 1",
     "number": 25,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
-    "parent": "Scourge",
+    "parent": "Any Scourge Source",
     "description": "An extra Scourge will be built from each egg at no additional cost."
   },
   "Shredding Claws (Zergling)": {
@@ -3882,7 +4161,7 @@
     "type": "Mutation 2",
     "number": 15,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Devourer",
     "description": "Devourer's attack speed increased by 25%."
@@ -3909,7 +4188,7 @@
     "type": "Mutation 2",
     "number": 18,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Guardian",
     "description": "Guardians gain +3 range."
@@ -3966,7 +4245,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Lurker",
-    "description": "Lurkers gain +6 range."
+    "description": "Lurkers gain +2 range."
   },
   "Adapted Spines (Lurker)": {
     "type": "Mutation 2",
@@ -3984,7 +4263,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Ravager",
-    "description": "Ravager Corrosive Bile deals an additional +40 damage."
+    "description": "Ravager Corrosive Bile deals an additional +40 damage to enemies."
   },
   "Bloated Bile Ducts (Ravager)": {
     "type": "Mutation 2",
@@ -3993,7 +4272,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Ravager",
-    "description": "Ravager Corrosive Bile hits a much larger area."
+    "description": "Ravager Corrosive Bile hits a much larger area and no longer deals friendly fire."
   },
   "Deep Tunnel (Ravager)": {
     "type": "Mutation 2",
@@ -4002,7 +4281,7 @@
     "classification": "progression_skip_balancing",
     "quantity": 1,
     "parent": "Ravager",
-    "description": "Ravagers gain the Deep Tunnel ability, \nwhich allows them to burrow to any visible location on the map."
+    "description": "Ravagers gain the Deep Tunnel ability, \nwhich allows them to burrow to any visible location on the map on creep.."
   },
   "Parasitic Bomb (Viper)": {
     "type": "Mutation 2",
@@ -4035,7 +4314,7 @@
     "type": "Mutation 3",
     "number": 2,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Brood Lord",
     "description": "Brood Lords gain increased movement speed."
@@ -4085,14 +4364,14 @@
     "parent": "Infestor",
     "description": "Infestors gain the Microbial Shroud ability, \nwhich reduces incoming damage from air units in an area."
   },
-  "Spawn Larvae (Swarm Queen)": {
+  "Wild Mutation (Swarm Queen)": {
     "type": "Mutation 3",
     "number": 8,
     "race": "ZERG",
     "classification": "useful",
     "quantity": 1,
     "parent": "Swarm Queen",
-    "description": "Swarm Queens gain the Spawn Larvae ability."
+    "description": "Swarm Queens gain the Wild Mutation ability, \nwhich grants a target friendly unit +100 life and double attack speed for 10 seconds."
   },
   "Deep Tunnel (Swarm Queen)": {
     "type": "Mutation 3",
@@ -4101,7 +4380,7 @@
     "classification": "progression_skip_balancing",
     "quantity": 1,
     "parent": "Swarm Queen",
-    "description": "Swarm Queens gain the Deep Tunnel ability."
+    "description": "Swarm Queens gain the Deep Tunnel ability, \nwhich allows them to burrow to any visible location on the map covered in creep."
   },
   "Organic Carapace (Swarm Queen)": {
     "type": "Mutation 3",
@@ -4128,16 +4407,16 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Swarm Queen",
-    "description": "Reduces Swarm Queen cost by 50 gas."
+    "description": "Reduces Swarm Queen cost by 25 gas."
   },
-  "Incubator Chamber (Swarm Queen)": {
+  "Incubator Chamber (Swarm Queen/Hive Queen)": {
     "type": "Mutation 3",
     "number": 13,
     "race": "ZERG",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Swarm Queen",
-    "description": "Swarm Queens may now be built two at a time from the Hatchery, Lair, or Hive."
+    "parent": "Hive Queen | Swarm Queen",
+    "description": "Swarm Queens and Hive Queens may now be built two at a time from the Hatchery, Lair, or Hive."
   },
   "Fungal Growth (Brood Queen)": {
     "type": "Mutation 3",
@@ -4224,7 +4503,7 @@
     "type": "Mutation 3",
     "number": 23,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Aberration",
     "description": "Aberrations spawn 2 Banelings upon death."
@@ -4242,7 +4521,7 @@
     "type": "Mutation 3",
     "number": 25,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Aberration",
     "description": "Reduces Aberration cost by 50 minerals and 25 gas."
@@ -4278,7 +4557,7 @@
     "type": "Mutation 3",
     "number": 29,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Corruptor",
     "description": "Reduces Corruptor cost by 50 minerals and 25 gas."
@@ -4467,7 +4746,7 @@
     "type": "Strain",
     "number": 10,
     "race": "ZERG",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Swarm Host",
     "description": "Swarm Hosts will spawn Flying Locusts."
@@ -4560,7 +4839,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Any Nydus Worm",
-    "description": "Reduces Nydus Worm and Echidna Worm cost by 50 minerals and 75 gas."
+    "description": "Reduces Nydus Worm and Echidna Worm cost by 25 minerals and 25 gas."
   },
   "Ouroboros Strain (Echidna Worm)": {
     "type": "Mutation 4",
@@ -4569,7 +4848,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Zerg Ourobouros Condition",
-    "description": "Allows Echidna Worms to train a limited assortment of combat units (Zerglings, Roaches, Hydralisks, and Aberrations) at a reduced time and cost."
+    "description": "Allows Echidna Worms to train a limited assortment of combat units \n(Zerglings, Pygalisks, Roaches, Hydralisks, and Aberrations) at a reduced time and cost."
   },
   "Ravenous Appetite (Nydus Worm)": {
     "type": "Mutation 4",
@@ -4641,7 +4920,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Infested Banshee",
-    "description": "Infested Banshees regenerate 20 life and energy per second while burrowed."
+    "description": "Allows Infested Banshees to Burrow. Infested Banshees regenerate 20 life and energy per second while burrowed."
   },
   "Cloud Dispersal (Infested Liberator)": {
     "type": "Mutation 4",
@@ -4650,7 +4929,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Infested Liberator",
-    "description": "Infested Liberators instantly transform into a cloud of microscopic organisms while attacking, reducing the damage they take by 85%."
+    "description": "Infested Liberators instantly transform into a cloud of microscopic organisms while attacking.\nReduces incoming damage by 85% while active."
   },
   "Viral Contamination (Infested Liberator)": {
     "type": "Mutation 4",
@@ -4776,7 +5055,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Infested Liberator",
-    "description": "Allows Infested Liberators to deploy into Defender Mode to attack ground units. Weapon knocks back the attack target and damages units behind it."
+    "description": "Allows Infested Liberators to deploy into Defender Mode to attack ground units.\nWeapon knocks back the attack target and damages units behind it."
   },
   "Progressive Baneling Launch (Aberration)": {
     "type": "Progressive",
@@ -4785,7 +5064,7 @@
     "classification": "progression",
     "quantity": 2,
     "parent": "Aberration",
-    "description": "Level 1: Allows Aberrations to periodically throw generated Banelings at air targets.\nLevel 2: Can store up to 3 Banelings. Can consume Banelings to recharge faster. Thrown Banelings benefit from Baneling upgrades. "
+    "description": "Level 1: Allows Aberrations to periodically throw generated Banelings at air targets.\nLevel 2: Can store up to 3 Banelings. Can consume Banelings to recharge faster. Thrown Banelings benefit from Baneling upgrades."
   },
   "Stimpack (Pygalisk)": {
     "type": "Mutation 5",
@@ -4876,6 +5155,69 @@
     "quantity": 1,
     "parent": "Spore Crawler",
     "description": "Spore Crawler gain +30 bonus damage against biological units."
+  },
+  "Sporefall (Corruptor)": {
+    "type": "Mutation 5",
+    "number": 19,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Corruptor",
+    "description": "Corruptors attacking air units cause splash damage to enemy ground units below the target."
+  },
+  "Distributed Attack (Impaler)": {
+    "type": "Mutation 5",
+    "number": 20,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Impaler",
+    "description": "Allows Impalers to distribute their attacks across multiple targets."
+  },
+  "Tentacle Extensions (Impaler)": {
+    "type": "Mutation 5",
+    "number": 21,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Impaler",
+    "description": "Allows Piercing Tentacle to hit an additional nearby secondary target for reduced damage."
+  },
+  "Deep Tunnel (Impaler)": {
+    "type": "Mutation 5",
+    "number": 22,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Impaler",
+    "description": "Impalers gain the Deep Tunnel ability, \nwhich allows them to burrow to any visible location on the map covered in creep."
+  },
+  "Psionic Mitochondria (Hive Queen)": {
+    "type": "Mutation 5",
+    "number": 23,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Hive Queen",
+    "description": "Hive Queens spawn with +25 energy, gain +50 maximum energy, and regenerate energy faster on creep."
+  },
+  "Strain Injection (Hive Queen)": {
+    "type": "Mutation 5",
+    "number": 24,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Hive Queen",
+    "description": "Hive Queens gain the Inject Strains ability, \nwhich causes zerg tech structures to spawn units or manifest attacks.."
+  },
+  "Swelled Transfusion (Hive Queen)": {
+    "type": "Mutation 5",
+    "number": 25,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Hive Queen",
+    "description": "Hive Queen Transfusion heals +25 life immediately, and can be used off creep."
   },
   "Kinetic Blast (Kerrigan Ability)": {
     "type": "Ability",
@@ -5092,6 +5434,123 @@
     "quantity": 1,
     "parent": null,
     "description": "Deals 100 damage to enemies around a large area and stuns them for 10 seconds."
+  },
+  "Carapace (Lurker)": {
+    "type": "Mutation 5",
+    "number": 26,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Lurker",
+    "description": "Lurkers gain +100 temporary life for 10 seconds on burrowing and unburrowing."
+  },
+  "Sonar Glands (Lurker)": {
+    "type": "Mutation 5",
+    "number": 27,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Lurker",
+    "description": "Lurkers gain detection and +4 sight range while burrowed."
+  },
+  "Pressurized Release (Lurker)": {
+    "type": "Mutation 5",
+    "number": 28,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Lurker",
+    "description": "Lurkers gain +1 range, and an additional +2 range while on creep."
+  },
+  "Rapid Morph (Lurker)": {
+    "type": "Mutation 5",
+    "number": 29,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Lurker",
+    "description": "Lurkers morph instantly from Hydralisks, and 15 seconds faster from Morphlings."
+  },
+  "Enduring Strain (Infested Marine)": {
+    "type": "Mutation 6",
+    "number": 0,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Infested Marine",
+    "description": "Infested Marines and Infested Troopers last 30 seconds longer."
+  },
+  "Leg Enhancements (Infested Marine)": {
+    "type": "Mutation 6",
+    "number": 1,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Infested Marine",
+    "description": "Infested Marines and Infested Troopers move faster while off-creep."
+  },
+  "Cauterizer (Infested SCV)": {
+    "type": "Mutation 6",
+    "number": 2,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Infested Units",
+    "description": "Allows Infested SCVs to repair non-mechanical units."
+  },
+  "Resourceful (Infested SCV)": {
+    "type": "Mutation 6",
+    "number": 3,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Infested Units",
+    "description": "Infested SCV repairs no longer cost resources."
+  },
+  "Disintegrating Acid (Ravager)": {
+    "type": "Mutation 6",
+    "number": 4,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Ravager",
+    "description": "Ravagers reduce the armor of enemies they attack by 1, stacking up to 3 times.\nCorrosive Bile applies max stacks instantly."
+  },
+  "Aerial Corrosive Bile (Ravager)": {
+    "type": "Mutation 6",
+    "number": 5,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Ravager",
+    "description": "Ravagers can launch a Corrosive Bile directly at the target location, but it can only damage air units."
+  },
+  "Burrowed Bombardment (Ravager)": {
+    "type": "Mutation 6",
+    "number": 6,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Ravager",
+    "description": "Ravagers can attack air units with their weapon while burrowed.\nRavagers can use Corrosive Bile while burrowed."
+  },
+  "Bone Plating (Ravager)": {
+    "type": "Mutation 6",
+    "number": 7,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Ravager",
+    "description": "Ravagers gain +35 maximum health and +1 armor."
+  },
+  "Writhing Abomination (Ravager)": {
+    "type": "Mutation 6",
+    "number": 8,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Ravager",
+    "description": "Ravagers spawn 2 Roachlings with Corrosive Bile and spawn 4 Roachlings on death."
   },
   "10 Kerrigan Levels": {
     "type": "Level",
@@ -5361,7 +5820,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": null,
-    "description": "Zerg structures regenerate health rapidly while on creep and out of combat. Does not apply to uprooted structures, or structures with the Mechanical tag."
+    "description": "Zerg structures regenerate health rapidly while on creep and out of combat.\nDoes not apply to uprooted structures, or structures with the Mechanical tag."
   },
   "Bio-Mechanical Stockpiling (Zerg)": {
     "type": "Evolution Pit",
@@ -5372,7 +5831,7 @@
     "parent": "Infested Factory or Starport",
     "description": "Infested Factories and Starports can store 3 additional unit charges."
   },
-  "Broodling Spore Saturation (Zerg)": {
+  "Broodling Packing (Zerg)": {
     "type": "Evolution Pit",
     "number": 15,
     "race": "ZERG",
@@ -5416,6 +5875,60 @@
     "quantity": 1,
     "parent": "Zerg Mercenaries",
     "description": "Halves the initial cooldown for all Zerg Mercenaries."
+  },
+  "Hydralisk Den Maturation (Zerg)": {
+    "type": "Evolution Pit",
+    "number": 20,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Lurker | Impaler",
+    "description": "Hydralisk Dens are replaced with Greater Hydralisk Dens, and Drones can now build Greater Hydralisk Dens directly."
+  },
+  "Spawn Splitterlings (Zerg)": {
+    "type": "Evolution Pit",
+    "number": 21,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Zerg buildings release splitterlings alongside broodlings on death."
+  },
+  "Spawn Banelings (Zerg)": {
+    "type": "Evolution Pit",
+    "number": 22,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "One Baneling Nest will periodically spawn Banelings."
+  },
+  "Spawn Scourge (Zerg)": {
+    "type": "Evolution Pit",
+    "number": 23,
+    "race": "ZERG",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "One Spire will periodically spawn Scourges."
+  },
+  "Spire Maturation (Zerg)": {
+    "type": "Evolution Pit",
+    "number": 24,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Brood Lord | Guardian | Devourer | Viper",
+    "description": "Spires are replaced with Greater Spires, and Drones can now build Greater Spires directly."
+  },
+  "Submerged Tumors (Zerg)": {
+    "type": "Evolution Pit",
+    "number": 25,
+    "race": "ZERG",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Any Source of Creep Tumors",
+    "description": "Your creep tumors are undetectable."
   },
   "Guardian": {
     "type": "Morph",
@@ -5523,7 +6036,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Battle strider with a powerful area attack. Can walk up and down cliffs. Attacks set fire to the ground, dealing extra damage to enemies over time."
+    "description": "Battle strider with a powerful area attack. Can walk up and down cliffs.\nAttacks set fire to the ground, dealing extra damage to enemies over time."
   },
   "Phoenix": {
     "type": "Unit",
@@ -5795,14 +6308,14 @@
     "parent": null,
     "description": "Siege artillery craft. Attacks from long range. Can use the Disintegration ability."
   },
-  "Mothership": {
+  "Tal'darim Mothership": {
     "type": "Unit 2",
     "number": 6,
     "race": "PROTOSS",
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Ultimate Protoss vessel. Can use the Vortex and Mass Recall abilities."
+    "description": "Ultimate Tal'darim vessel. Can use Thermal Lance, Vortex, and Blink."
   },
   "Arbiter": {
     "type": "Unit 2",
@@ -5838,7 +6351,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Support craft. Applies a stacking slow to targets."
+    "description": "Support craft. Applies a slow to attack targets."
   },
   "Dawnbringer": {
     "type": "Unit 2",
@@ -5876,6 +6389,24 @@
     "parent": null,
     "description": "Fast skirmish starfighter. Can target ground units."
   },
+  "Aiur Mothership": {
+    "type": "Unit 2",
+    "number": 15,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Ultimate Aiur vessel. Can use Battery Overcharge, Revitalize Shields, and Vortex.\nCloaks nearby friendly units. Morphed from an Aiur Mothership Core."
+  },
+  "Purifier Mothership": {
+    "type": "Unit 2",
+    "number": 16,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Ultimate Purifier vessel. Can use Enhanced Power Redirection,\nOverload Weapon Systems, and Vortex. Morphed from a Purifier Mothership Core."
+  },
   "Oppressor": {
     "type": "Unit 2",
     "number": 17,
@@ -5892,7 +6423,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "Purifier Scout variant. Has no ground attack, but a stronger air attack, which can be upgraded to hit multiple targets. Can use the Corona Beam ability."
+    "description": "Purifier Scout variant. Has no ground attack, but a stronger air attack.\nCan be upgraded to hit multiple targets. Can use the Corona Beam ability."
   },
   "Mist Wing": {
     "type": "Unit 2",
@@ -6074,23 +6605,23 @@
     "parent": "Adept",
     "description": "Increases Adept shield maximum by +50."
   },
-  "Disintegrating Particles (Stalker/Instigator/Slayer)": {
+  "Disintegrating Particles (Stalker)": {
     "type": "Forge 1",
     "number": 6,
     "race": "PROTOSS",
     "classification": "progression",
     "quantity": 1,
-    "parent": "Stalker Class",
-    "description": "Increases weapon damage of Stalkers, Instigators, and Slayers."
+    "parent": "Stalker",
+    "description": "Increases weapon damage of Stalkers."
   },
-  "Particle Reflection (Stalker/Instigator/Slayer)": {
+  "Particle Reflection (Stalker)": {
     "type": "Forge 1",
     "number": 7,
     "race": "PROTOSS",
     "classification": "progression",
     "quantity": 1,
-    "parent": "Stalker Class",
-    "description": "Attacks fired by Stalkers, Instigators, and Slayers have a chance to bounce to additional targets for reduced damage."
+    "parent": "Stalker",
+    "description": "Attacks fired by Stalkers have a chance to bounce to additional targets for reduced damage."
   },
   "Concentrated Antimatter (Dragoon)": {
     "type": "Forge 1",
@@ -6108,7 +6639,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Dragoon",
-    "description": "Dragoons gain +20 life and their shield regeneration rate is doubled. Allows Dragoons to regenerate shields in combat."
+    "description": "Dragoons gain +20 life and their shield regeneration rate is doubled.\nAllows Dragoons to regenerate shields in combat."
   },
   "Singularity Charge (Dragoon)": {
     "type": "Forge 1",
@@ -6191,23 +6722,23 @@
     "parent": "Tempest",
     "description": "Tempests gain +8 range against air targets and +8 cast range."
   },
-  "Ionic Wavelength Flux (Phoenix/Mirage/Skirmisher)": {
+  "Ionic Wavelength Flux (Phoenix)": {
     "type": "Forge 1",
     "number": 19,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Phoenix Class",
-    "description": "Increases Phoenix, Mirage, and Skirmisher weapon damage by +2."
+    "parent": "Phoenix",
+    "description": "Increases Phoenix weapon damage by +2."
   },
-  "Anion Pulse-Crystals (Phoenix/Mirage/Skirmisher)": {
+  "Anion Pulse-Crystals (Phoenix)": {
     "type": "Forge 1",
     "number": 20,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Phoenix Class",
-    "description": "Increases Phoenix, Mirage, and Skirmiser range by +2."
+    "parent": "Phoenix",
+    "description": "Increases Phoenix range by +2."
   },
   "Stealth Drive (Corsair)": {
     "type": "Forge 1",
@@ -6270,7 +6801,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Oracle",
-    "description": "Oracles no longer need to to spend energy to attack."
+    "description": "Oracles no longer need to spend energy to attack."
   },
   "Chronostatic Reinforcement (Arbiter)": {
     "type": "Forge 1",
@@ -6452,23 +6983,23 @@
     "parent": "Vanguard",
     "description": "Increases Vanguard attack area."
   },
-  "Singularity Charge (Immortal/Annihilator)": {
+  "Singularity Charge (Annihilator)": {
     "type": "Forge 2",
     "number": 18,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Immortal | Annihilator",
-    "description": "Increases Immortal and Annihilator attack range by +2."
+    "parent": "Annihilator",
+    "description": "Increases Annihilator attack range by +2."
   },
-  "Advanced Targeting (Immortal/Annihilator)": {
+  "Advanced Targeting (Immortal)": {
     "type": "Forge 2",
     "number": 19,
     "race": "PROTOSS",
     "classification": "progression",
     "quantity": 1,
-    "parent": "Immortal | Annihilator",
-    "description": "Immortals and Annihilators can attack air units."
+    "parent": "Immortal",
+    "description": "Immortals can change their weapons into anti-air mode temporarily."
   },
   "Pacification Protocol (Colossus)": {
     "type": "Forge 2",
@@ -6497,41 +7028,41 @@
     "parent": "Wrathwalker",
     "description": "Increases Wrathwalker weapon range by +1."
   },
-  "Shroud of Adun (Dark Templar/Avenger/Blood Hunter)": {
+  "Shroud of Adun (Dark Templar)": {
     "type": "Forge 2",
     "number": 23,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Dark Templar Class",
-    "description": "Increases Dark Templar, Avenger, and Blood Hunter maximum shields by +80."
+    "parent": "Dark Templar",
+    "description": "Increases Dark Templar maximum shields by +80."
   },
-  "Shadow Guard Training (Dark Templar/Avenger/Blood Hunter)": {
+  "Shadow Guard Training (Avenger)": {
     "type": "Forge 2",
     "number": 24,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Dark Templar Class",
-    "description": "Increases Dark Templar, Avenger, and Blood Hunter maximum life by +40."
+    "parent": "Avenger",
+    "description": "Increases Avengers maximum life by +80."
   },
-  "Blink (Dark Templar/Avenger/Blood Hunter)": {
+  "Blink (Dark Templar)": {
     "type": "Forge 2",
     "number": 25,
     "race": "PROTOSS",
     "classification": "progression",
     "quantity": 1,
-    "parent": "Dark Templar Class",
-    "description": "Dark Templar, Avengers, and Blood Hunters gain the Blink ability."
+    "parent": "Dark Templar",
+    "description": "Dark Templars gain the Blink ability."
   },
-  "Resource Efficiency (Dark Templar/Avenger/Blood Hunter)": {
+  "Resource Efficiency (Dark Templar)": {
     "type": "Forge 2",
     "number": 26,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Dark Templar Class",
-    "description": "Reduces Dark Templar, Avenger, and Blood Hunter cost by 50 gas."
+    "parent": "Dark Templar",
+    "description": "Reduces Dark Templar cost by 50 gas."
   },
   "Dark Archon Meld (Dark Templar)": {
     "type": "Forge 2",
@@ -6704,23 +7235,23 @@
     "parent": "Havoc",
     "description": "Havocs gain increased range for Squad Sight, Target Lock, and Force Field."
   },
-  "Leg Enhancements (Zealot/Sentinel/Centurion)": {
+  "Leg Enhancements (Zealot)": {
     "type": "Forge 3",
     "number": 16,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Zealot | Sentinel | Centurion",
-    "description": "Zealots, Sentinels, and Centurions gain increased movement speed."
+    "parent": "Zealot",
+    "description": "Zealots gain increased movement speed."
   },
-  "Shield Capacity (Zealot/Sentinel/Centurion)": {
+  "Shield Capacity (Zealot)": {
     "type": "Forge 3",
     "number": 17,
     "race": "PROTOSS",
     "classification": "progression_skip_balancing",
     "quantity": 1,
-    "parent": "Zealot | Sentinel | Centurion",
-    "description": "Zealots, Sentinels, and Centurions gain +30 maximum shields."
+    "parent": "Zealot",
+    "description": "Zealots gain +30 maximum shields. Additionally, they gain +2 shield armor while using Whirlwind."
   },
   "Bosonic Core (Oracle)": {
     "type": "Forge 3",
@@ -6735,19 +7266,19 @@
     "type": "Forge 3",
     "number": 19,
     "race": "PROTOSS",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Scout",
     "description": "Reduces Scout cost by 75 minerals and 25 gas."
   },
-  "Disruptor Dispersion (Immortal/Annihilator)": {
+  "Disruptor Dispersion (Annihilator)": {
     "type": "Forge 3",
     "number": 20,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Immortal | Annihilator",
-    "description": "Immortals and Annihilators deal minor splash damage."
+    "parent": "Annihilator",
+    "description": "Annihilator Shadow Cannon slows targets in a small area."
   },
   "Cloaking Module (Disruptor)": {
     "type": "Forge 3",
@@ -6765,7 +7296,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Disruptor",
-    "description": "Allows Purification Nova to hit air units. Bonus damage to shields is now baseline for enemies (friendly damage unaffected)."
+    "description": "Allows Purification Nova to hit air units. Bonus damage to shields is now baseline for enemies."
   },
   "Restrained Destruction (Disruptor)": {
     "type": "Forge 3",
@@ -6774,7 +7305,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Disruptor",
-    "description": "Purification Nova does 50% reduced damage to friendly units and structures."
+    "description": "Purification Nova does 75% reduced damage to friendly units,\nand only deals friendly fire at the center of the nova."
   },
   "Interplanetary Range (Tempest)": {
     "type": "Forge 3",
@@ -6902,6 +7433,96 @@
     "parent": "Pulsar",
     "description": "Pulsars now regenerate life when out of combat."
   },
+  "Time Field Modules (Aiur/Purifier/Tal'darim Mothership)": {
+    "type": "Forge 4",
+    "number": 8,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Mothership Class",
+    "description": "Allows Motherships to create a large field that manipulates the battlefield, with each Mothership having different effects. Costs resources to be able to use."
+  },
+  "Wormhole Modules (Aiur/Purifier/Tal'darim Mothership)": {
+    "type": "Forge 4",
+    "number": 9,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Mothership Class",
+    "description": "Allows Aiur Motherships to use Nexus Recall, Purifier Motherships to use Mass Recall, and Taldarim Motherships to use Wormhole Transit. Costs resources to be able to use."
+  },
+  "Hangar Installations (Aiur/Purifier/Tal'darim Mothership)": {
+    "type": "Forge 4",
+    "number": 10,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Mothership Class",
+    "description": "Allows Motherships to install a Hangar to house support drones, with each Mothership having different drones. Costs resources to research."
+  },
+  "Astral Restoration (Aiur Mothership)": {
+    "type": "Forge 4",
+    "number": 11,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aiur Mothership",
+    "description": "Allows Aiur Motherships to temporarily increase the radius of Cloaking Field and heal allies within it. Costs resources to be able to use."
+  },
+  "Planet Cracker (Purifier Mothership)": {
+    "type": "Forge 4",
+    "number": 12,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Purifier Mothership",
+    "description": "Allows Purifier Motherships to deal massive damage in an increasing area after a brief delay. Costs resources to be able to use."
+  },
+  "Summon Death Fleet (Tal'darim Mothership)": {
+    "type": "Forge 4",
+    "number": 13,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Tal'darim Mothership",
+    "description": "Allows Tal'darim Motherships to summon 6 Destroyers with timed life. Costs resources to be able to use."
+  },
+  "Harmonized Feedback Conductors (Aiur Mothership)": {
+    "type": "Forge 4",
+    "number": 14,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aiur Mothership",
+    "description": "Aiur Mothership abilities will also cast Feedback on a nearby enemy unit. Costs resources to research."
+  },
+  "Khalai Shield Rechargers (Aiur Mothership)": {
+    "type": "Forge 4",
+    "number": 15,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aiur Mothership",
+    "description": "Aiur Mothership's weapon will also restore shields to a nearby friendly unit when it deals damage. Costs resources to research."
+  },
+  "Symbol Of Unity (Aiur Mothership)": {
+    "type": "Forge 4",
+    "number": 16,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aiur Mothership",
+    "description": "Aiur Motherships grant increased energy regeneration to nearby friendly units, increased for Aiur units. Costs resources to research."
+  },
+  "Cybros Shielding (Purifier Mothership)": {
+    "type": "Forge 4",
+    "number": 17,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Purifier Mothership",
+    "description": "Purifier Motherships take or provide damage reduction to units under the effects of their offensive abilities. Costs resources to research."
+  },
   "Accelerated Warp (Oppressor)": {
     "type": "Forge 4",
     "number": 18,
@@ -6954,7 +7575,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Mist Wing",
-    "description": "Cloak no longer drains energy (but still prevents base energy regeneration). The Mist Wing becomes undetectable for 5 seconds upon cloaking."
+    "description": "Cloak no longer drains energy (but still prevents base energy regeneration).\nThe Mist Wing becomes undetectable for 5 seconds upon cloaking."
   },
   "Pilot (Mist Wing)": {
     "type": "Forge 4",
@@ -6981,7 +7602,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Instigator",
-    "description": "Instigators gain the Reconstruction ability, allowing them to be reconstructed on death with a 240 seconds cooldown. Using Blink reduces the cooldown."
+    "description": "Instigators gain the Reconstruction ability, allowing them to be reconstructed on death with a 240 seconds cooldown.\nUsing Blink reduces the cooldown."
   },
   "Archon Merge (Dark Templar)": {
     "type": "Forge 4",
@@ -7018,6 +7639,420 @@
     "quantity": 1,
     "parent": "Reaver",
     "description": "Reduces Reaver cost by 50 minerals, 75 gas, and 1 supply."
+  },
+  "Amplified Power Rerouter (Purifier Mothership)": {
+    "type": "Forge 5",
+    "number": 1,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Purifier Mothership",
+    "description": "Purifier Motherships provide attack speed to nearby friendly units, increased if they have no shields or if they're a Purifier unit. Costs resources to research."
+  },
+  "Purified Embers (Purifier Mothership)": {
+    "type": "Forge 5",
+    "number": 2,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Purifier Mothership",
+    "description": "Purifier Motherships reduce the armor and deal damage over time to targets they attack. Costs resources to research."
+  },
+  "Shadow of Death (Tal'darim Mothership)": {
+    "type": "Forge 5",
+    "number": 3,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Tal'darim Mothership",
+    "description": "Taldarim Motherships slow the attack and movement speed of nearby enemy ground units. Costs resources to research."
+  },
+  "Soul-Forged Conduits (Tal'darim Mothership)": {
+    "type": "Forge 5",
+    "number": 4,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Tal'darim Mothership",
+    "description": "Friendly units that die near Tal'darim Motherships restore health and shields to them, increased if the unit was a Tal'darim unit. Costs resources to research."
+  },
+  "Blood-Fused Particles (Tal'darim Mothership)": {
+    "type": "Forge 5",
+    "number": 5,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Tal'darim Mothership",
+    "description": "Taldarim Mothership's primary weapon gains massively attacked speed, but has reduced attack damage. Costs resources to research."
+  },
+  "Surface Stabilizer (Oracle)": {
+    "type": "Forge 5",
+    "number": 6,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Oracle",
+    "description": "Allows the Oracle to transform into Ground mode.\nGround mode grants increased life, shields and weapon range.\nPulsar Beam does not use energy in Ground mode, and can only target air units."
+  },
+  "Distributed Attack (Tempest)": {
+    "type": "Forge 5",
+    "number": 7,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Tempest",
+    "description": "Allows Tempests to distribute their attacks across multiple targets."
+  },
+  "Vorazun's Teachings (Centurion)": {
+    "type": "Forge 5",
+    "number": 8,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Centurion",
+    "description": "Cloaks the Centurion for 5 seconds after using Darkcoil."
+  },
+  "Quantum Dodge (Centurion)": {
+    "type": "Forge 5",
+    "number": 9,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Centurion",
+    "description": "Centurions dodge every 4th instance of damage."
+  },
+  "Combat Reconstruction (Sentinel)": {
+    "type": "Forge 5",
+    "number": 10,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Sentinel",
+    "description": "Attacking an enemy restores 1 second of Reconstruction cooldown."
+  },
+  "Adanium Casing (Sentinel)": {
+    "type": "Forge 5",
+    "number": 11,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Sentinel",
+    "description": "Sentinels gain +20 maximum life and +1 armor."
+  },
+  "Nyon Overcharge (Slayer)": {
+    "type": "Forge 5",
+    "number": 12,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Slayer",
+    "description": "Slayers gain an overcharged attack every 14 seconds.\nOvercharged attacks deal double damage.\nAdditionally causes all overcharged attacks to deal damage in a small area."
+  },
+  "Phase Alignment (Slayer)": {
+    "type": "Forge 5",
+    "number": 13,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Slayer",
+    "description": "Reduces Phasing Armor cooldown by 1 second."
+  },
+  "Ihan Coil (Instigator)": {
+    "type": "Forge 5",
+    "number": 14,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Instigator",
+    "description": "Whenever the Instigator uses Blink, it will fire an additional Particle Disruptor shot at enemies in front of it."
+  },
+  "Solarite Screen (Stalwart)": {
+    "type": "Forge 5",
+    "number": 15,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Stalwart",
+    "description": "Hardened Shields reduce damage to 5."
+  },
+  "Nerazim Coating (Probe)": {
+    "type": "Forge 5",
+    "number": 16,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Probes are permanently cloaked."
+  },
+  "Way of Retribution (Avenger)": {
+    "type": "Forge 5",
+    "number": 17,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Avenger",
+    "description": "Allows Avengers to charge at nearby enemy units with kills.\nAlso grants temporary attack speed."
+  },
+  "Accelerated Warp (Avenger)": {
+    "type": "Forge 5",
+    "number": 18,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Avenger",
+    "description": "Avengers gain increased training and warp-in speed."
+  },
+  "Strategic Retreat (Avenger)": {
+    "type": "Forge 5",
+    "number": 19,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Avenger",
+    "description": "On Recall, Avengers grant armor and shield armor to nearby allied units."
+  },
+  "Essence Drain (Blood Hunter)": {
+    "type": "Forge 5",
+    "number": 20,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Blood Hunter",
+    "description": "Blood Hunters recover life and shields over time on attacking,\nwhile a nearby enemy is affected by Void Stasis."
+  },
+  "Frozen in Agony (Blood Hunter)": {
+    "type": "Forge 5",
+    "number": 21,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Blood Hunter",
+    "description": "Increases the duration of Void Stasis. The target can be attacked towards the end of the duration.\nAlso allows casting Void Stasis on air units."
+  },
+  "Alarak's Call (Blood Hunter)": {
+    "type": "Forge 5",
+    "number": 22,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Blood Hunter",
+    "description": "The first 5 Blood Hunters in a mission do not cost any vespene gas."
+  },
+  "Countermeasures (Immortal)": {
+    "type": "Forge 5",
+    "number": 23,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Immortal",
+    "description": "Immortals deal damage to enemy units attacking them, while their Barrier is active."
+  },
+  "Warp Relocate (Immortal)": {
+    "type": "Forge 5",
+    "number": 24,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Immortal",
+    "description": "Immortals gain the Warp Relocate ability, \nwhich allows them to warp to a nearby location."
+  },
+  "Eternal Duty (Immortal)": {
+    "type": "Forge 5",
+    "number": 25,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Immortal",
+    "description": "Up to twice per mission, upon building a Robotics Facility, an Immortal is warped in immediately.\nThese Immortals do not use supply."
+  },
+  "Nano Reassembly (Immortal)": {
+    "type": "Forge 5",
+    "number": 26,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Immortal",
+    "description": "Immortals regenerate life while not in combat."
+  },
+  "Shadow Path (Annihilator)": {
+    "type": "Forge 5",
+    "number": 27,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Annihilator",
+    "description": "Annihilators are cloaked and get additional movespeed while not in combat."
+  },
+  "Resource Efficiency (Annihilator)": {
+    "type": "Forge 5",
+    "number": 28,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Annihilator",
+    "description": "Reduces Annihilator cost by 25 minerals and 1 supply."
+  },
+  "Advanced Targeting (Annihilator)": {
+    "type": "Forge 5",
+    "number": 29,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Annihilator",
+    "description": "Annihilators can change their weapons into anti-air mode temporarily."
+  },
+  "Accelerated Warp (Vanguard)": {
+    "type": "Forge 6",
+    "number": 0,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Vanguard",
+    "description": "Vanguards gain increased training and warp-in speed."
+  },
+  "Bloodshard Coating (Vanguard)": {
+    "type": "Forge 6",
+    "number": 1,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Vanguard",
+    "description": "Increases Vanguard life by +25 and armor by +1."
+  },
+  "Flare (Vanguard)": {
+    "type": "Forge 6",
+    "number": 2,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": "Vanguard",
+    "description": "Vanguards gain the Flare ability, \nwhich reveals a target area and detects cloaked units."
+  },
+  "Resource Efficiency (Dragoon)": {
+    "type": "Forge 6",
+    "number": 3,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Dragoon",
+    "description": "Reduces Dragoon cost by 50 gas."
+  },
+  "Accelerated Warp (Phoenix)": {
+    "type": "Forge 6",
+    "number": 4,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Phoenix",
+    "description": "Phoenix gain increased training and warp-in speed."
+  },
+  "Shield Capacity (Phoenix)": {
+    "type": "Forge 6",
+    "number": 5,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Phoenix",
+    "description": "Increases Phoenix shields by 80 and shield armor by 1."
+  },
+  "Levitation Booster (Phoenix)": {
+    "type": "Forge 6",
+    "number": 6,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Phoenix",
+    "description": "Allows Graviton Beam to lift massive units and small structures."
+  },
+  "Gravimetric Discharge (Phoenix)": {
+    "type": "Forge 6",
+    "number": 7,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Phoenix",
+    "description": "Ion Cannon missiles will chain to one nearby target affected by Graviton Beam."
+  },
+  "Eternal Duty (Mirage)": {
+    "type": "Forge 6",
+    "number": 8,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Mirage",
+    "description": "Stargates and Fleet Beacons warp in one free Mirage each.\nThese Mirages are limited to 3 per mission and do not use supply."
+  },
+  "Phase Alignment (Mirage)": {
+    "type": "Forge 6",
+    "number": 9,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Mirage",
+    "description": "Reduces the cooldown of Phasing Armor by 1 second."
+  },
+  "Afterimage (Mirage)": {
+    "type": "Forge 6",
+    "number": 10,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Mirage",
+    "description": "Allows Mirages to create a hallucination when taking damage."
+  },
+  "Observer Module (Mirage)": {
+    "type": "Forge 6",
+    "number": 11,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Mirage",
+    "description": "Mirages gain +1 weapon range, +3 sight range and detection."
+  },
+  "Ultimate Sacrifice (Skirmisher)": {
+    "type": "Forge 6",
+    "number": 12,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Skirmisher",
+    "description": "Upon death, the Skirmisher crashes into a nearby enemy ground unit,\ndealing damage in a small area."
+  },
+  "Resource Efficiency (Skirmisher)": {
+    "type": "Forge 6",
+    "number": 13,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Skirmisher",
+    "description": "Reduces Skirmisher cost by 25 minerals and 25 gas."
+  },
+  "Essence Drain (Skirmisher)": {
+    "type": "Forge 6",
+    "number": 14,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Skirmisher",
+    "description": "Skirmisher attacks restore up to 10 life over 1 second."
+  },
+  "Bloodshard Coating (Skirmisher)": {
+    "type": "Forge 6",
+    "number": 15,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Skirmisher",
+    "description": "Increases the Skirmishers life by 80 and armor by 1."
+  },
+  "Terrazine Injectors (Skirmisher)": {
+    "type": "Forge 6",
+    "number": 16,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Skirmisher",
+    "description": "Skirmishers gain the Terrazine Injectors ability, \nwhich massively increases attack speed at the cost of losing health over time. Attack speed bonus decays over the duration."
   },
   "Whirlwind (Zealot)": {
     "type": "War Council",
@@ -7077,7 +8112,7 @@
     "type": "War Council",
     "number": 6,
     "race": "PROTOSS",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Adept",
     "description": "Adept War Council upgrade.\nAdept shades apply a debuff to enemies they touch, increasing damage taken by +5."
@@ -7089,7 +8124,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Slayer",
-    "description": "Slayer War Council ability.\nSlayers can now blink. After blinking, the Slayer's next attack within 8 seconds deals double damage."
+    "description": "Slayer War Council ability.\nSlayers can now blink. After blinking, the Slayer's next attack within 8 seconds is overcharged.\nOvercharged attacks deal double damage."
   },
   "Kryhas Cloak (Avenger)": {
     "type": "War Council",
@@ -7125,7 +8160,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": "Blood Hunter",
-    "description": "Blood Hunter War Council upgrade.\nBlood Hunters attack twice as quickly."
+    "description": "Blood Hunter War Council upgrade.\nBonus damage against Biological applies to all targets."
   },
   "Double Shield Recharge (Sentry)": {
     "type": "War Council",
@@ -7350,7 +8385,7 @@
     "classification": "useful",
     "quantity": 1,
     "parent": "Pulsar",
-    "description": "Pulsar War Council upgrade.\nFully-stacked slow on non-heroic targets also applies a defense debuff."
+    "description": "Pulsar War Council upgrade.\nSlowing structures also applies a defense debuff."
   },
   "Solarite Lens (Dawnbringer)": {
     "type": "War Council 2",
@@ -7379,14 +8414,14 @@
     "parent": "Skylord",
     "description": "Skylord War Council ability.\nSkylords gain the Jump ability, \nwhich instantly teleports the Skylord a short distance."
   },
-  "Solar Beam (Trireme)": {
+  "Bomber Miniaturization (Trireme)": {
     "type": "War Council 2",
     "number": 10,
     "race": "PROTOSS",
     "classification": "progression",
     "quantity": 1,
     "parent": "Trireme",
-    "description": "Trireme War Council weapon.\nTriremes gain an anti-air laser attack that deals more damage over time."
+    "description": "Trireme War Council upgrade.\nTriremes now carry a maximum of 5 bombers, up from 3."
   },
   "Disintegration (Tempest)": {
     "type": "War Council 2",
@@ -7424,14 +8459,32 @@
     "parent": "Oracle",
     "description": "Oracle War Council upgrade.\nEnemies caught by the Oracle's Stasis Ward may now be attacked for the first 5 seconds of stasis."
   },
-  "Integrated Power (Mothership)": {
+  "Integrated Power (Tal'darim Mothership)": {
     "type": "War Council 2",
     "number": 15,
     "race": "PROTOSS",
     "classification": "useful",
     "quantity": 1,
-    "parent": "Mothership",
-    "description": "Mothership War Council upgrade.\nAllows Motherships to move at full speed outside pylon power."
+    "parent": "Tal'darim Mothership",
+    "description": "Tal'darim Mothership War Council upgrade.\nAllows Tal'darim Motherships to move at full speed outside pylon power."
+  },
+  "Valorous Resolve (Aiur Mothership)": {
+    "type": "War Council 2",
+    "number": 16,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Aiur Mothership",
+    "description": "Aiur Mothership War Council upgrade.\nAiur Motherships also grant shield armor to friendly units in it's Cloaking Field."
+  },
+  "Mobile Power Field (Purifier Mothership)": {
+    "type": "War Council 2",
+    "number": 17,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Purifier Mothership",
+    "description": "Purifier Mothership War Council upgrade.\nPurifier Motherships passively project a power source around them."
   },
   "Vulcan Blaster (Oppressor)": {
     "type": "War Council 2",
@@ -7509,7 +8562,7 @@
     "type": "Spear Of Adun",
     "number": 3,
     "race": "PROTOSS",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": null,
     "description": "The Spear of Adun creates 3 temporal fields that freeze enemy units and structures in time."
@@ -7527,7 +8580,7 @@
     "type": "Spear Of Adun",
     "number": 5,
     "race": "PROTOSS",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": null,
     "description": "The Spear of Adun warps all units in a target area back to the primary Nexus and gives them a temporary shield."
@@ -7613,14 +8666,14 @@
     "parent": null,
     "description": "Assimilators automatically harvest Vespene Gas without the need for Probes."
   },
-  "Warp Harmonization (Protoss)": {
+  "Warp Harmonization (Robotics Facility)": {
     "type": "Solarite Core",
     "number": 4,
     "race": "PROTOSS",
     "classification": "progression_skip_balancing",
     "quantity": 1,
     "parent": null,
-    "description": "Stargates and Robotics Facilities can transform to utilize Warp In technology. Warp In cooldowns are 20% faster than original build times."
+    "description": "Robotics Facilities can transform to utilize Warp In technology. Warp In cooldowns are 20% faster than original build times."
   },
   "Guardian Shell (Spear of Adun)": {
     "type": "Solarite Core",
@@ -7662,7 +8715,7 @@
     "type": "Solarite Core",
     "number": 9,
     "race": "PROTOSS",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Protoss Static Defense",
     "description": "Protoss defensive structures gain +2 range."
@@ -7671,7 +8724,7 @@
     "type": "Solarite Core",
     "number": 10,
     "race": "PROTOSS",
-    "classification": "useful",
+    "classification": "progression",
     "quantity": 1,
     "parent": "Protoss Attacking Structure",
     "description": "Increases the attack speed of Protoss defensive structures by 25%."
@@ -7710,7 +8763,7 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "You can warp in additonal Probes from your Nexus to any visible location within a Pylon's power field. Has a 30 second cooldown and can store up to 2 charges."
+    "description": "You can warp in additional Probes from your Nexus to any visible location within a Pylon's power field.\nHas a 30 second cooldown and can store up to 2 charges."
   },
   "Elder Probes (Protoss)": {
     "type": "Solarite Core",
@@ -7719,6 +8772,276 @@
     "classification": "progression",
     "quantity": 1,
     "parent": null,
-    "description": "You can warp in a group of 5 Elder Probes, tough builders from the Brood War. Elder Probes can provide a Power Field and get reconstructed on death. Can only be used once per mission."
+    "description": "You can warp in a group of 5 Elder Probes, tough builders from the Brood War.\nElder Probes can provide a Power Field and get reconstructed on death.\nCan only be used once per mission."
+  },
+  "Psi Enhancement (Pylon)": {
+    "type": "Solarite Core",
+    "number": 15,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Pylons provide 50% more supply and a larger power field."
+  },
+  "Khaydarin Core (Nexus)": {
+    "type": "Solarite Core",
+    "number": 16,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Each Nexus provides a power field."
+  },
+  "Operational Efficiency (Fleet Beacon)": {
+    "type": "Solarite Core",
+    "number": 17,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Fleet Beacon Units",
+    "description": "Removes the vespene cost and halves the mineral cost of Fleet Beacons.\nAlso allows building a Fleet Beacon without a Stargate."
+  },
+  "Operational Efficiency (Robotics Bay)": {
+    "type": "Solarite Core",
+    "number": 18,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Robotics Bay Units",
+    "description": "Removes the vespene cost and halves the mineral cost of Robotics Bays.\nAlso allows building a Robotics Bay without a Robotics Facility."
+  },
+  "Operational Efficiency (Templar Archive)": {
+    "type": "Solarite Core",
+    "number": 19,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Templar Archive Units",
+    "description": "Removes the vespene cost and halves the mineral cost of Templar Archives.\nAlso allows building a Templar Archive without a Gateway."
+  },
+  "Operational Efficiency (Dark Shrine)": {
+    "type": "Solarite Core",
+    "number": 20,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": "Dark Shrine Units",
+    "description": "Removes the vespene cost and halves the mineral cost of Dark Shrines.\nAlso allows building a Dark Shrine without a Gateway."
+  },
+  "Production Efficiency (Protoss)": {
+    "type": "Solarite Core",
+    "number": 21,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Reduces the cost of Gateways by 50 minerals.\nReduces the cost of Robotics Facilities and Stargates by 50 vespene."
+  },
+  "Warp Harmonization (Stargate)": {
+    "type": "Solarite Core",
+    "number": 22,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Stargates can transform to utilize Warp In technology. Warp In cooldowns are 20% faster than original build times."
+  },
+  "Chrono Boost Efficiency (Nexus)": {
+    "type": "Solarite Core",
+    "number": 23,
+    "race": "PROTOSS",
+    "classification": "useful",
+    "quantity": 1,
+    "parent": null,
+    "description": "Doubles the effect of Nexus Chrono Boost."
+  },
+  "Augmented Shields (Protoss)": {
+    "type": "Solarite Core",
+    "number": 24,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Protoss structures gain +2 shield armor and can regenerate shield in combat."
+  },
+  "Lightning Dash (Artanis Ability)": {
+    "type": "Artanis Items",
+    "number": 0,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis dashes to a target location,\ndealing 50 damage to ground enemies in the area and stunning them for 1.25 seconds."
+  },
+  "Phase Prism (Artanis Ability)": {
+    "type": "Artanis Items",
+    "number": 1,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis puts a unit in stasis for 5 seconds, pulling nearby enemy units toward that unit. Can be recast for Artanis to swap places with the unit in stasis and then pull enemies toward himself."
+  },
+  "Valor of the Firstborn (Artanis Passive)": {
+    "type": "Artanis Items",
+    "number": 2,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis gains 20% attack speed and restores shields equal to 25% of the damage dealt by his attacks."
+  },
+  "Voltaic Shock (Artanis Ability)": {
+    "type": "Artanis Items",
+    "number": 3,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis deals 45 damage to enemy units in the area, increased to 75 against air units. Air units hit are grounded for 5 seconds."
+  },
+  "Astral Wind (Artanis Ability)": {
+    "type": "Artanis Items",
+    "number": 4,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis restores 175 shields and 75 life to himself, and heals nearby friendly units for 75 shields and 25 life. Its cooldown is reduced by 6 seconds whenever Artanis attacks."
+  },
+  "Shield Overload (Artanis Passive)": {
+    "type": "Artanis Items",
+    "number": 5,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis gains +200 maximum shields. When Artanis casts an ability, he restores shields equal to the ability's energy cost."
+  },
+  "Resurgence (Artanis Passive)": {
+    "type": "Artanis Items",
+    "number": 6,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "When Artanis takes lethal damage, he becomes invulnerable for 3 seconds,\nafter which he knocks back all nearby enemies and fully restores his life and shields.\n240-second cooldown."
+  },
+  "Psionic Assault (Artanis Passive)": {
+    "type": "Artanis Items",
+    "number": 7,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Allows Artanis to attack air units. This weapon can be enabled or disabled in Artanis' passive menu."
+  },
+  "Force of Will (Artanis Passive)": {
+    "type": "Artanis Items",
+    "number": 8,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis gains +150 maximum life and +100% shield and life regeneration. When Artanis is at max health, his life regeneration converts into shield regeneration."
+  },
+  "Tempered in Twilight (Artanis Passive)": {
+    "type": "Artanis Items",
+    "number": 9,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis gains +4 attack damage and restores +1 energy each time he attacks."
+  },
+  "Strength in Unity (Artanis Ability)": {
+    "type": "Artanis Items",
+    "number": 10,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis grants bonuses to nearby friendly units based on the Protoss factions of the units around him. Artanis gains double these bonuses and counts as the faction of his Weapon Aspect."
+  },
+  "Suppression Pulse (Artanis Ability)": {
+    "type": "Artanis Items",
+    "number": 11,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Artanis deals 20 damage to nearby enemies and reduces their attack damage by 100% for 4 seconds."
+  },
+  "Exterminate (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 12,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Tal'darim Aspect Active.\nArtanis charges his target and begins attacking them, gaining +15 attack damage and 100% attack speed for 6 seconds."
+  },
+  "Malash's Malevolence (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 13,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Tal'darim Aspect Passive.\nArtanis' attacks deal an additional 7 damage to 4 enemy units near his target."
+  },
+  "Cleansing Smite (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 14,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Purifier Aspect Active.\nArtanis deals 50 damage to nearby enemy units and an additional 50 damage over 5 seconds. The damage over time restores shields to Artanis equal to 75% of the damage dealt."
+  },
+  "Clolarion's Confidence (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 15,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Purifier Aspect Passive.\nWhenever Artanis takes damage, he deals 25 damage to a nearby enemy. Can only occur once per second."
+  },
+  "Shadow Slice (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 16,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Nerazim Aspect Active.\nArtanis quickly teleports behind an enemy and deals 175 damage to them before teleporting back. This ability's cooldown and cost are refunded by 50% if it kills the targeted enemy."
+  },
+  "Raszagal's Rhythm (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 17,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Nerazim Aspect Passive.\nWhen Artanis uses an ability, his next attack deals 25 additional damage and restores 10 energy."
+  },
+  "Blade Waltz (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 18,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Aiur Aspect Active.\nArtanis dashes forward, dealing 50 damage to all enemies he passes through and an additional 50 damage to enemies near the end of the dash."
+  },
+  "Tassadar's Teachings (Artanis Aspect)": {
+    "type": "Artanis Items",
+    "number": 19,
+    "race": "PROTOSS",
+    "classification": "progression",
+    "quantity": 1,
+    "parent": null,
+    "description": "Aiur Aspect Passive.\nWhen Artanis uses an ability, he deals 10 damage to enemies in its area of effect. Charge empowers his next attack to deal AoE damage."
   }
 }

@@ -1,0 +1,894 @@
+{
+  "Liberation Day (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "The Outlaws (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Zero Hour (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Evacuation (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Outbreak (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Safe Haven (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Haven's Fall (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Smash and Grab (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "The Dig (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "The Moebius Factor (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Supernova (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Maw of the Void (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Devil's Playground (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Welcome to the Jungle (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Breakout (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Ghost of a Chance": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "The Great Train Robbery (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Cutthroat (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Engine of Destruction (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Media Blitz (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Piercing the Shroud": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Gates of Hell (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Belly of the Beast": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Shatter the Sky (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "All-In (Terran)": {
+    "faction": "Terran",
+    "campaign": "wol"
+  },
+  "Whispers of Doom": {
+    "faction": "Protoss",
+    "campaign": "prophecy"
+  },
+  "A Sinister Turn (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "prophecy"
+  },
+  "Echoes of the Future (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "prophecy"
+  },
+  "In Utter Darkness (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "prophecy"
+  },
+  "Lab Rat (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Back in the Saddle": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Rendezvous (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Harvest of Screams (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Shoot the Messenger (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Enemy Within (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Domination (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Fire in the Sky (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Old Soldiers (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Waking the Ancient (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "The Crucible (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Supreme": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Infested (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Hand of Darkness (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Phantoms of the Void (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "With Friends Like These": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Conviction": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Planetfall (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Death From Above (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "The Reckoning (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "hots"
+  },
+  "Dark Whispers (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "prologue"
+  },
+  "Ghosts in the Fog (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "prologue"
+  },
+  "Evil Awoken": {
+    "faction": "Protoss",
+    "campaign": "prologue"
+  },
+  "For Aiur! (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "The Growing Shadow (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "The Spear of Adun (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Sky Shield (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Brothers in Arms (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Amon's Reach (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Last Stand (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Forbidden Weapon (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Temple of Unification (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "The Infinite Cycle": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Harbinger of Oblivion (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Unsealing the Past (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Purification (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Steps of the Rite (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Rak'Shir (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Templar's Charge (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Templar's Return": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "The Host (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Salvation (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "lotv"
+  },
+  "Into the Void (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "epilogue"
+  },
+  "The Essence of Eternity (Terran)": {
+    "faction": "Terran",
+    "campaign": "epilogue"
+  },
+  "Amon's Fall (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "epilogue"
+  },
+  "The Escape": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "Sudden Strike (Terran)": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "Enemy Intelligence (Terran)": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "Trouble In Paradise (Terran)": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "Night Terrors (Terran)": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "Flashpoint (Terran)": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "In the Enemy's Shadow": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "Dark Skies (Terran)": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "End Game (Terran)": {
+    "faction": "Terran",
+    "campaign": "nco"
+  },
+  "Liberation Day (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Liberation Day (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "The Outlaws (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "The Outlaws (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Zero Hour (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Zero Hour (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Evacuation (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Evacuation (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Outbreak (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Outbreak (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Safe Haven (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Safe Haven (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Haven's Fall (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Haven's Fall (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Smash and Grab (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Smash and Grab (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "The Dig (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "The Dig (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "The Moebius Factor (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "The Moebius Factor (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Supernova (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Supernova (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Maw of the Void (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Maw of the Void (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Devil's Playground (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Devil's Playground (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Welcome to the Jungle (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Welcome to the Jungle (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Breakout (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Breakout (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "The Great Train Robbery (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "The Great Train Robbery (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Cutthroat (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Cutthroat (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Engine of Destruction (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Engine of Destruction (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Media Blitz (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Media Blitz (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "A Sinister Turn (Terran)": {
+    "faction": "Terran",
+    "campaign": "prophecy"
+  },
+  "A Sinister Turn (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "prophecy"
+  },
+  "Echoes of the Future (Terran)": {
+    "faction": "Terran",
+    "campaign": "prophecy"
+  },
+  "Echoes of the Future (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "prophecy"
+  },
+  "In Utter Darkness (Terran)": {
+    "faction": "Terran",
+    "campaign": "prophecy"
+  },
+  "In Utter Darkness (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "prophecy"
+  },
+  "Gates of Hell (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Gates of Hell (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Shatter the Sky (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "Shatter the Sky (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "All-In (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "wol"
+  },
+  "All-In (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "wol"
+  },
+  "Lab Rat (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Lab Rat (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Rendezvous (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Rendezvous (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Harvest of Screams (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Harvest of Screams (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Shoot the Messenger (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Shoot the Messenger (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Enemy Within (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Enemy Within (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Domination (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Domination (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Fire in the Sky (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Fire in the Sky (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Old Soldiers (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Old Soldiers (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Waking the Ancient (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Waking the Ancient (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "The Crucible (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "The Crucible (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Infested (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Infested (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Hand of Darkness (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Hand of Darkness (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Phantoms of the Void (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Phantoms of the Void (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Planetfall (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Planetfall (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Death From Above (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "Death From Above (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "The Reckoning (Terran)": {
+    "faction": "Terran",
+    "campaign": "hots"
+  },
+  "The Reckoning (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "hots"
+  },
+  "Dark Whispers (Terran)": {
+    "faction": "Terran",
+    "campaign": "prologue"
+  },
+  "Dark Whispers (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "prologue"
+  },
+  "Ghosts in the Fog (Terran)": {
+    "faction": "Terran",
+    "campaign": "prologue"
+  },
+  "Ghosts in the Fog (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "prologue"
+  },
+  "For Aiur! (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "For Aiur! (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "The Growing Shadow (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "The Growing Shadow (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "The Spear of Adun (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "The Spear of Adun (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Sky Shield (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Sky Shield (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Brothers in Arms (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Brothers in Arms (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Amon's Reach (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Amon's Reach (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Last Stand (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Last Stand (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Forbidden Weapon (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Forbidden Weapon (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Temple of Unification (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Temple of Unification (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Harbinger of Oblivion (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Harbinger of Oblivion (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Unsealing the Past (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Unsealing the Past (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Purification (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Purification (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Steps of the Rite (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Steps of the Rite (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Rak'Shir (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Rak'Shir (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Templar's Charge (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Templar's Charge (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "The Host (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "The Host (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Salvation (Terran)": {
+    "faction": "Terran",
+    "campaign": "lotv"
+  },
+  "Salvation (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "lotv"
+  },
+  "Into the Void (Terran)": {
+    "faction": "Terran",
+    "campaign": "epilogue"
+  },
+  "Into the Void (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "epilogue"
+  },
+  "The Essence of Eternity (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "epilogue"
+  },
+  "The Essence of Eternity (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "epilogue"
+  },
+  "Amon's Fall (Terran)": {
+    "faction": "Terran",
+    "campaign": "epilogue"
+  },
+  "Amon's Fall (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "epilogue"
+  },
+  "Sudden Strike (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "nco"
+  },
+  "Sudden Strike (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "nco"
+  },
+  "Enemy Intelligence (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "nco"
+  },
+  "Enemy Intelligence (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "nco"
+  },
+  "Trouble In Paradise (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "nco"
+  },
+  "Trouble In Paradise (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "nco"
+  },
+  "Night Terrors (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "nco"
+  },
+  "Night Terrors (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "nco"
+  },
+  "Flashpoint (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "nco"
+  },
+  "Flashpoint (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "nco"
+  },
+  "Dark Skies (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "nco"
+  },
+  "Dark Skies (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "nco"
+  },
+  "End Game (Zerg)": {
+    "faction": "Zerg",
+    "campaign": "nco"
+  },
+  "End Game (Protoss)": {
+    "faction": "Protoss",
+    "campaign": "nco"
+  }
+}
