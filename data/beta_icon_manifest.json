@@ -189,9 +189,6 @@
  "Amplified Assimilators (Protoss)": [
   "icons/original/btn-research-terran-microfiltering.png"
  ],
- "Amplified Power Rerouter (Purifier Mothership)": [
-  "icons/original/btn-upgrade-protoss-purifier-sentry-optimizedemittersresearch-orange.png"
- ],
  "Anabolic Synthesis (Ultralisk)": [
   "icons/blizzard/btn-upgrade-zerg-anabolicsynthesis.png"
  ],
@@ -206,6 +203,9 @@
  ],
  "Antennae (Overlord)": [
   "icons/blizzard/btn-ability-zerg-overlord-oversight-off.png"
+ ],
+ "Anti-Air Countermeasures (Bulwark Company)": [
+  "icons/blizzard/btn-upgrade-terran-nova-superscience.png"
  ],
  "Anti-Armor Missile (Raven)": [
   "icons/blizzard/btn-ability-terran-shreddermissile-color.png"
@@ -237,6 +237,9 @@
  "Archon Merge (Dark Templar)": [
   "icons/blizzard/btn-unit-protoss-archon.png"
  ],
+ "Ares-Class Targeting Add-on (Bulwark Company)": [
+  "icons/original/btn-upgrade-terran-aresclasstargetingaddon.png"
+ ],
  "Ares-Class Targeting System (Goliath)": [
   "icons/blizzard/btn-upgrade-swann-aresclasstargetingsystem.png"
  ],
@@ -248,6 +251,9 @@
  ],
  "Argus Talisman (Dark Archon)": [
   "icons/original/btn-argus-talisman.png"
+ ],
+ "Armament Stabilizers (Shock Division)": [
+  "icons/blizzard/btn-ability-mengsk-siegetank-flyingtankarmament.png"
  ],
  "Armor Melting Blasters (Oppressor)": [
   "icons/original/btn-armor-metling-blasters.png"
@@ -268,6 +274,9 @@
   "icons/blizzard/btn-ability-hornerhan-raven-analyzetarget.png"
  ],
  "Astral Restoration (Aiur Mothership)": [
+  "icons/blizzard/btn-ability-protoss-astralwind.png"
+ ],
+ "Astral Wind (Artanis Ability)": [
   "icons/blizzard/btn-ability-protoss-astralwind.png"
  ],
  "Augmented Shields (Protoss)": [
@@ -351,6 +360,10 @@
  "Blackhammer": [
   "icons/blizzard/btn-unit-terran-thormengsk.png"
  ],
+ "Blade Waltz (Artanis Aspect)": [
+  "icons/original/btn-ability-blade-dash.png",
+  "icons/original/btn-upgrade-protoss-tassadars-teachings.png"
+ ],
  "Blazefire Gunblade (Nova Weapon)": [
   "icons/blizzard/btn-upgrade-nova-equipment-gunblade_sword.png"
  ],
@@ -374,9 +387,6 @@
  ],
  "Blood Shield (Supplicant)": [
   "icons/blizzard/btn-upgrade-protoss-alarak-supplicantarmor.png"
- ],
- "Blood-Fused Particles (Tal'darim Mothership)": [
-  "icons/original/btn-ability-protoss-orbitalthermallance-taldarim.png"
  ],
  "Bloodshard Coating (Skirmisher)": [
   "icons/blizzard/btn-amonshardsarmor.png"
@@ -433,6 +443,9 @@
  ],
  "Bulwark Company": [
   "icons/original/btn-unit-terran-goliath-mengsk.png"
+ ],
+ "Bulwark Field (Blackhammer)": [
+  "icons/blizzard/btn-ability-mengsk-thor-bigboycover.png"
  ],
  "Bunker": [
   "icons/blizzard/btn-building-terran-bunker.png"
@@ -531,6 +544,10 @@
  "Chronostatic Reinforcement (Arbiter)": [
   "icons/original/btn-chronostatic-reinforcement.png"
  ],
+ "Cleansing Smite (Artanis Aspect)": [
+  "icons/original/btn-ability-protoss-cleansing-smite.png",
+  "icons/original/btn-ability-protoss-clolarion.png"
+ ],
  "Cloak (Battlecruiser)": [
   "icons/blizzard/btn-ability-terran-cloak-color.png"
  ],
@@ -542,6 +559,9 @@
  ],
  "Cloaking Module (Sentry/Energizer/Havoc)": [
   "icons/blizzard/btn-upgrade-protoss-alarak-permanentcloak.png"
+ ],
+ "Clolarion's Confidence (Artanis Aspect)": [
+  "icons/original/btn-ability-protoss-clolarion.png"
  ],
  "Cloud Dispersal (Infested Liberator)": [
   "icons/blizzard/btn-upgrade-zerg-stukov-infestedliberatorswarmcloud.png"
@@ -597,6 +617,9 @@
  "Construction Jump Jets (SCV)": [
   "icons/original/btn-scv-cliffjump.png"
  ],
+ "Consume (Infestor)": [
+  "icons/blizzard/btn-ability-zerg-consume.png"
+ ],
  "Corona Beam (Caladrius)": [
   "icons/original/btn-ability-protoss-coronabeam.png"
  ],
@@ -632,9 +655,6 @@
  ],
  "Crushing Grip (Kerrigan Ability)": [
   "icons/blizzard/btn-ability-swarm-kerrigan-crushinggrip.png"
- ],
- "Cybros Shielding (Purifier Mothership)": [
-  "icons/original/btn-ability-protoss-purifier-shield-ex2.png"
  ],
  "Cyclone": [
   "icons/blizzard/btn-unit-terran-cyclone.png"
@@ -785,6 +805,13 @@
  "Elder Probes (Protoss)": [
   "icons/blizzard/btn-unit-collection-probe-remastered.png"
  ],
+ "Electromagnetic Disruption (Psi Spire)": [
+  "icons/original/btn-ability-protoss-psistorm-cripple.png"
+ ],
+ "Elusive Rotors (Night Wolf)": [
+  "icons/original/btn-upgrade-terran-evasive-rotors.png",
+  "icons/blizzard/btn-upgrade-terran-hyperflightrotors.png"
+ ],
  "Emergency Provisions (Bunker)": [
   "icons/blizzard/btn-tips-droppedterrazine.png"
  ],
@@ -805,6 +832,9 @@
  ],
  "Enduring Strain (Infested Marine)": [
   "icons/blizzard/btn-upgrade-zerg-stukov-unlockresearchbundle_infestedcivilianmarines_07.png"
+ ],
+ "Energized Backlash (Night Wolf)": [
+  "icons/blizzard/btn-upgrade-stetmann-corruptormissileaoe.png"
  ],
  "Energizer": [
   "icons/blizzard/btn-unit-protoss-sentry-purifier.png"
@@ -849,9 +879,7 @@
   "icons/original/btn-immortal-eternalduty.png"
  ],
  "Eternal Duty (Mirage)": [
-  "icons/original/btn-immortal-eternalduty.png",
-  "icons/blizzard/btn-ability-protoss-massrecall.png",
-  "icons/blizzard/btn-building-protoss-fleetbeacon.png"
+  "icons/original/btn-immortal-eternalduty.png"
  ],
  "Evolutionary Leap (Zerg)": [
   "icons/blizzard/evolution_coop.png"
@@ -870,6 +898,16 @@
  ],
  "Explosive Spores (Guardian)": [
   "icons/blizzard/btn-ability-zerg-dehaka-guardian-explosivespores.png"
+ ],
+ "Extended Thermal Lance (Colossus)": [
+  "icons/blizzard/btn-upgrade-protoss-extendedthermallance.png"
+ ],
+ "Exterminate (Artanis Aspect)": [
+  "icons/original/btn-ability-exterminate.png",
+  "icons/original/btn-upgrade-protoss-malash.png"
+ ],
+ "Extra Missiles (Caladrius)": [
+  "icons/original/btn-side-missiles.png"
  ],
  "Extra Supplies (Command Center)": [
   "icons/blizzard/btn-ability-terran-calldownextrasupplies-color.png"
@@ -910,8 +948,14 @@
  "Flux Vanes (Void Ray/Destroyer/Pulsar/Dawnbringer)": [
   "icons/blizzard/btn-upgrade-protoss-fluxvanes.png"
  ],
+ "Focused Lens (Launch Bay)": [
+  "icons/blizzard/btn-ability-zeratul-stalker-vengeanceofthevoid.png"
+ ],
  "Force Field (Sentry)": [
   "icons/blizzard/btn-ability-protoss-forcefield-color.png"
+ ],
+ "Force of Will (Artanis Passive)": [
+  "icons/blizzard/btn-ability-protoss-forceofwill.png"
  ],
  "Forged Chassis (Energizer)": [
   "icons/original/btn-forged-chassis.png"
@@ -995,6 +1039,9 @@
  "Graviton Catapult (Carrier/Trireme)": [
   "icons/blizzard/btn-upgrade-protoss-gravitoncatapult.png"
  ],
+ "Graviton Catapult (Launch Bay)": [
+  "icons/blizzard/btn-upgrade-protoss-gravitoncatapult.png"
+ ],
  "Gravity Sling (Tempest)": [
   "icons/blizzard/btn-upgrade-protoss-tectonicdisruptors.png"
  ],
@@ -1028,11 +1075,16 @@
  "Hammer Securities": [
   "icons/original/btn-unit-terran-maraudermercenary.png"
  ],
+ "Hammer of the Law (Blackhammer)": [
+  "icons/original/btn-upgrade-hammer-of-the-law.png"
+ ],
+ "Hangar Installations (Aiur/Purifier/Tal'darim Mothership)": [
+  "icons/original/btn-ability-protoss-carrierrepairdrones-purifier.png",
+  "icons/blizzard/btn-ability-protoss-carrierrepairdrones.png",
+  "icons/blizzard/btn-unit-collection-taldarim-interceptor.png"
+ ],
  "Hardened Carapace (Zergling)": [
   "icons/blizzard/btn-upgrade-zerg-hardenedcarapace.png"
- ],
- "Harmonized Feedback Conductors (Aiur Mothership)": [
-  "icons/blizzard/btn-ability-protoss-feedbackaoe-color.png"
  ],
  "Havoc": [
   "icons/blizzard/btn-unit-protoss-sentry-taldarim.png"
@@ -1184,6 +1236,10 @@
  "Infernal Pre-Igniter (Firebat)": [
   "icons/blizzard/btn-upgrade-terran-infernalpreigniter.png"
  ],
+ "Inferno Blitz (Blackhammer)": [
+  "icons/blizzard/btn-ability-hornerhan-wraith-attackspeed.png",
+  "icons/blizzard/btn-ability-stetmann-corruptormissilebarrage.png"
+ ],
  "Infest Broodlings (Kerrigan Passive)": [
   "icons/blizzard/abilityicon_spawnbroodlings_square.png"
  ],
@@ -1256,9 +1312,6 @@
  "Internal Tech Module (Siege Tank)": [
   "icons/blizzard/btn-upgrade-terran-internalizedtechmodule.png"
  ],
- "Internal Tech Module (Wraith)": [
-  "icons/blizzard/btn-upgrade-terran-internalizedtechmodule.png"
- ],
  "Interplanetary Range (Tempest)": [
   "icons/blizzard/ui_aicommand_build_open_aggressivepush.png"
  ],
@@ -1317,6 +1370,9 @@
  "Jump Jets (Warhound)": [
   "icons/blizzard/btn-ability-neutral-ursadonleap.png"
  ],
+ "Jump Jets MKII (Bulwark Company)": [
+  "icons/original/btn-upgrade-goliath-mengsk-cliff-jump.png"
+ ],
  "Jump Suit Module (Nova Suit Module)": [
   "icons/blizzard/btn-upgrade-nova-jetpack.png"
  ],
@@ -1329,9 +1385,6 @@
  "Khalai Replicators (Reaver)": [
   "icons/blizzard/btn-ability-protoss-entomb.png"
  ],
- "Khalai Shield Rechargers (Aiur Mothership)": [
-  "icons/blizzard/talent-vorazun-level07-improvedshieldregeneration.png"
- ],
  "Khaydarin Amulet (High Templar/Signifier)": [
   "icons/blizzard/btn-upgrade-protoss-khaydarinamulet.png"
  ],
@@ -1343,6 +1396,9 @@
  ],
  "Khaydarin Monolith": [
   "icons/blizzard/btn-unit-protoss-khaydarinmonolith.png"
+ ],
+ "Khaydarin Surge (Khaydarin Monolith)": [
+  "icons/blizzard/btn-upgrade-protoss-alarak-stunnonheroicenemies.png"
  ],
  "Kinetic Blast (Kerrigan Ability)": [
   "icons/blizzard/btn-ability-kerrigan-kineticblast.png"
@@ -1386,6 +1442,9 @@
  "Latticed Shielding (Stalwart)": [
   "icons/original/btn-latticed-shielding.png"
  ],
+ "Launch Bay": [
+  "icons/original/btn-protoss-launchbay.png"
+ ],
  "Launching Vector Compensator (Valkyrie)": [
   "icons/original/btn-launch-vector-compensator.png"
  ],
@@ -1409,6 +1468,9 @@
  ],
  "Liberator": [
   "icons/blizzard/btn-unit-terran-liberator.png"
+ ],
+ "Lightning Dash (Artanis Ability)": [
+  "icons/blizzard/btn-ability-protoss-lightningdash.png"
  ],
  "Lingering Concealment (Widow Mine)": [
   "icons/blizzard/btn-ability-terran-widowminehidden.png"
@@ -1451,6 +1513,9 @@
  ],
  "Magrail Munitions (Marine)": [
   "icons/blizzard/btn-upgrade-terran-magrailmunitions.png"
+ ],
+ "Malash's Malevolence (Artanis Aspect)": [
+  "icons/original/btn-upgrade-protoss-malash.png"
  ],
  "Malignant Creep (Zerg)": [
   "icons/blizzard/btn-ability-kerrigan-malignantcreep.png"
@@ -1543,6 +1608,9 @@
  "Modernized Servos (Instigator)": [
   "icons/original/btn-modernized-servos.png"
  ],
+ "Moebius Shielding (Bulwark Company)": [
+  "icons/original/btn-upgrade-defense-protocol.png"
+ ],
  "Moirai Impulse Drive (Battlecruiser)": [
   "icons/original/btn-moirai-impulse-drive.png"
  ],
@@ -1582,6 +1650,10 @@
  "Nano Reassembly (Immortal)": [
   "icons/blizzard/btn-progression-protoss-fenix-13-offlinesuitregen.png"
  ],
+ "Napalm Strike (Shock Division)": [
+  "icons/original/btn-upgrade-terran-lava-strike.png",
+  "icons/blizzard/btn-techupgrade-terran-bearclawnozzles.png"
+ ],
  "Nemesis Rounds (Emperor's Shadow)": [
   "icons/original/btn-upgrade-terran-nemesis-rounds-base.png",
   "icons/original/btn-upgrade-terran-nemesis-rounds-bio.png",
@@ -1596,6 +1668,9 @@
  ],
  "Network Disruption (Corsair)": [
   "icons/blizzard/btn-ability-protoss-disruptionblast.png"
+ ],
+ "Neural Parasite (Infestor)": [
+  "icons/blizzard/btn-ability-zerg-neuralparasite-color.png"
  ],
  "Neutron Shields (Corsair)": [
   "icons/original/btn-neutron-shields.png"
@@ -1676,6 +1751,9 @@
   "icons/blizzard/btn-upgrade-terran-optimizedlogistics.png"
  ],
  "Optimized Logistics (Marine)": [
+  "icons/blizzard/btn-upgrade-terran-optimizedlogistics.png"
+ ],
+ "Optimized Logistics (Nukes)": [
   "icons/blizzard/btn-upgrade-terran-optimizedlogistics.png"
  ],
  "Optimized Ordnance (Protoss)": [
@@ -1765,8 +1843,14 @@
  "Phase Bulwark (Adept)": [
   "icons/blizzard/btn-upgrade-protoss-adeptshieldupgrade.png"
  ],
+ "Phase Cannon (Photon Cannon)": [
+  "icons/blizzard/btn-ability-protoss-phasecannon.png"
+ ],
  "Phase Cloak (Predator)": [
   "icons/original/btn-phase-cloak.png"
+ ],
+ "Phase Prism (Artanis Ability)": [
+  "icons/original/btn-ability-phase-prism.png"
  ],
  "Phase Reactor (Stalker)": [
   "icons/blizzard/btn-ability-protoss-blinkshieldrestore.png"
@@ -1783,9 +1867,8 @@
  "Physical Therapy (Field Response Theta)": [
   "icons/original/btn-upgrade-terran-physical-therapy.png"
  ],
- "Pilot (Mist Wing)": [
-  "icons/blizzard/btn-ability-protoss-veilofshadowsvorazun.png",
-  "icons/blizzard/btn-ability-terran-unloadall.png"
+ "Pilot Training (Mist Wing)": [
+  "icons/blizzard/btn-ability-protoss-veilofshadowsvorazun.png"
  ],
  "Plagued Munitions (Infested Marine)": [
   "icons/blizzard/btn-ability-stukov-plaugedmunitions.png"
@@ -1811,6 +1894,9 @@
  "Potent Bile (Ravager)": [
   "icons/blizzard/potentbile_coop.png"
  ],
+ "Power Grid Stabilizer (Psi Spire)": [
+  "icons/blizzard/btn-ability-zeratul-avatarofform-psionicgale.png"
+ ],
  "Power Overwhelming (Ascendant)": [
   "icons/blizzard/btn-upgrade-protoss-alarak-ascendantspermanentlybetter.png"
  ],
@@ -1831,6 +1917,10 @@
  ],
  "Pressurized Release (Lurker)": [
   "icons/blizzard/btn-ability-dehaka-fanofknives.png"
+ ],
+ "Preyseeker Missiles (Night Wolf)": [
+  "icons/blizzard/btn-upgrade-terran-nova-bansheemissilestrik.png",
+  "icons/blizzard/btn-upgrade-terran-recalibratedexplosives.png"
  ],
  "Pride of Augustgrad": [
   "icons/blizzard/btn-unit-terran-battlecruisermengsk.png"
@@ -1864,7 +1954,7 @@
  ],
  "Progressive Augmented Thrusters (Planetary Fortress)": [
   "icons/blizzard/btn-ability-mengsk-siegetank-flyingtankarmament.png",
-  "icons/blizzard/btn-ability-terran-liftoff.png"
+  "icons/blizzard/btn-ability-terran-detectionconedebuff.png"
  ],
  "Progressive Automated Mitosis (Infested Siege Tank)": [
   "icons/original/btn-automated-mitosis-lvl1.png",
@@ -1942,8 +2032,8 @@
   "icons/blizzard/btn-upgrade-protoss-shieldslevel3.png"
  ],
  "Progressive Proxy Pylon (Spear of Adun)": [
-  "icons/blizzard/btn-ability-spearofadun-warpinreinforcements.png",
-  "icons/blizzard/btn-ability-spearofadun-deploypylon.png"
+  "icons/blizzard/btn-ability-spearofadun-deploypylon.png",
+  "icons/blizzard/btn-ability-spearofadun-warpinreinforcements.png"
  ],
  "Progressive Regenerative Bio-Steel (Terran)": [
   "icons/original/btn-regenerativebiosteel-blue.png",
@@ -2004,10 +2094,6 @@
   "icons/original/btn-permacloak-wraith.png",
   "icons/original/btn-techupgrade-terran-tomahawkpowercell-color.png"
  ],
- "Progressive Transport Hook (Siege Tank)": [
-  "icons/blizzard/btn-ability-mengsk-siegetank-flyingtankarmament.png",
-  "icons/blizzard/btn-ability-tychus-medivac.png"
- ],
  "Progressive Tri-Lithium Power Cell (Diamondback)": [
   "icons/original/btn-upgrade-terran-trilithium-power-cell.png",
   "icons/original/btn-upgrade-terran-tungsten-spikes.png"
@@ -2057,6 +2143,34 @@
  "Prolonged Dispersion (Guardian)": [
   "icons/blizzard/btn-upgrade-zerg-abathur-prolongeddispersion.png"
  ],
+ "Promotion Granted (Aegis Guard)": [
+  "icons/blizzard/btn-ability-mengsk-marauder-royalstimpack.png",
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png"
+ ],
+ "Promotion Granted (Blackhammer)": [
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png"
+ ],
+ "Promotion Granted (Bulwark Company)": [
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png",
+  "icons/blizzard/btn-upgrade-terran-nova-hellfiremissiles.png"
+ ],
+ "Promotion Granted (Emperor's Shadow)": [
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png"
+ ],
+ "Promotion Granted (Field Response Theta)": [
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png"
+ ],
+ "Promotion Granted (Night Wolf)": [
+  "icons/original/btn-ability-terran-apocalypse-now.png",
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png"
+ ],
+ "Promotion Granted (Shock Division)": [
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png"
+ ],
+ "Promotion Granted (Son of Korhal)": [
+  "icons/blizzard/btn-ability-terran-haleoflead.png",
+  "icons/blizzard/btn-progression-mengsk-15-promotiongranted.png"
+ ],
  "Propellant Sacs (Guardian)": [
   "icons/original/btn-propellant-sacs.png"
  ],
@@ -2076,6 +2190,14 @@
  "Psi Screen (Psi Disrupter)": [
   "icons/blizzard/btn-progression-protoss-fenix-1-zealotsuit.png"
  ],
+ "Psi Spire": [
+  "icons/original/btn-protoss-psispire.png"
+ ],
+ "Psionic Assault (Artanis Passive)": [
+  "icons/original/btn-ability-exterminate.png",
+  "icons/blizzard/btn-upgrade-protoss-airweaponslevel0.png",
+  "icons/blizzard/btn-upgrade-protoss-airweaponslevel3.png"
+ ],
  "Psionic Lash (Spectre)": [
   "icons/original/btn-techupgrade-terran-psioniclash-color.png",
   "icons/original/btn-ultrasonic-pulse-color.png"
@@ -2094,9 +2216,6 @@
  ],
  "Pulse Grenades (Nova Gadget)": [
   "icons/blizzard/btn-upgrade-nova-btn-upgrade-nova-pulsegrenade.png"
- ],
- "Purified Embers (Purifier Mothership)": [
-  "icons/blizzard/btn-upgrade-protoss-fenix-dragoonovercharge.png"
  ],
  "Purifier Beam (Spear of Adun)": [
   "icons/blizzard/btn-ability-spearofadun-purifierbeam.png"
@@ -2146,6 +2265,9 @@
  "Rapid Metamorph (Baneling)": [
   "icons/original/btn-rapid-metamorph.png"
  ],
+ "Rapid Power Cycling (Khaydarin Monolith)": [
+  "icons/blizzard/btn-ability-zeratul-darktemplar-voidfury.png"
+ ],
  "Rapid Power Cycling (Wrathwalker)": [
   "icons/blizzard/btn-upgrade-protoss-wrathwalker-chargetimeimproved.png"
  ],
@@ -2169,6 +2291,9 @@
  ],
  "Raptor Strain (Zergling)": [
   "icons/blizzard/btn-unit-zerg-zergling-raptor.png"
+ ],
+ "Raszagal's Rhythm (Artanis Aspect)": [
+  "icons/blizzard/btn-ability-protoss-veilofshadowsvorazun.png"
  ],
  "Ravager": [
   "icons/blizzard/btn-unit-zerg-ravager.png"
@@ -2214,6 +2339,9 @@
  ],
  "Repair Drones (Carrier)": [
   "icons/blizzard/btn-ability-protoss-carrierrepairdrones.png"
+ ],
+ "Repulsor Shell (Photon Cannon)": [
+  "icons/blizzard/btn-ability-zeratul-photoncannon-shadeprojection.png"
  ],
  "Resonating Glaives (Adept)": [
   "icons/blizzard/btn-upgrade-protoss-resonatingglaives.png"
@@ -2283,6 +2411,9 @@
  "Resource Efficiency (Missile Turret)": [
   "icons/blizzard/btn-ability-hornerhan-salvagebonus.png"
  ],
+ "Resource Efficiency (Nukes)": [
+  "icons/blizzard/btn-ability-hornerhan-salvagebonus.png"
+ ],
  "Resource Efficiency (Nydus Worm/Echidna Worm)": [
   "icons/blizzard/btn-ability-hornerhan-salvagebonus.png"
  ],
@@ -2350,8 +2481,16 @@
  "Restrained Destruction (Disruptor)": [
   "icons/blizzard/btn-upgrade-stetmann-banelingmanashieldefficiency.png"
  ],
+ "Resurgence (Artanis Passive)": [
+  "icons/blizzard/btn-ability-protoss-resurgence.png"
+ ],
  "Retinal Augmentation (Infested Marine)": [
   "icons/blizzard/btn-upgrade-zerg-stukov-infestedmarinerangeupgrade.png"
+ ],
+ "Retrofitted Cannons (Shock Division)": [
+  "icons/original/btn-upgrade-terran-retrofitted-cannons.png",
+  "icons/blizzard/btn-ability-mengsk-siegetank-shockandawe.png",
+  "icons/blizzard/btn-upgrade-terran-vehicleweaponslevel1.png"
  ],
  "Ripwave Missiles (Viking)": [
   "icons/blizzard/btn-upgrade-raynor-ripwavemissiles.png"
@@ -2387,8 +2526,7 @@
   "icons/blizzard/btn-unit-terran-sciencevessel.png"
  ],
  "Scourge": [
-  "icons/blizzard/btn-unit-zerg-scourge.png",
-  "icons/blizzard/talent-zagara-level04-scourgeresearchbundle.png"
+  "icons/blizzard/btn-unit-zerg-scourge.png"
  ],
  "Scourge Incubation (Corruptor)": [
   "icons/blizzard/btn-unit-zerg-scourge.png"
@@ -2420,6 +2558,10 @@
  "Sentry": [
   "icons/blizzard/btn-unit-protoss-sentry.png"
  ],
+ "Servo Coolant (Siege Tank)": [
+  "icons/blizzard/btn-unit-terran-siegetank.png",
+  "icons/blizzard/btn-unit-terran-siegetanksiegemode.png"
+ ],
  "Severing Glaive (Mutalisk)": [
   "icons/blizzard/btn-upgrade-zerg-explosiveglaive.png"
  ],
@@ -2429,8 +2571,9 @@
  "Shadow Path (Annihilator)": [
   "icons/original/btn-annihilator-cloak.png"
  ],
- "Shadow of Death (Tal'darim Mothership)": [
-  "icons/original/alarakdeath_ingame_heroportrait.png"
+ "Shadow Slice (Artanis Aspect)": [
+  "icons/blizzard/btn-ability-protoss-veilofshadowsvorazun.png",
+  "icons/blizzard/btn-ability-zeratul-hero-shadowcleave.png"
  ],
  "Shaped Blast (Siege Tank)": [
   "icons/original/btn-techupgrade-terran-shapedblast-color.png"
@@ -2462,6 +2605,9 @@
  "Shield Overcharge (Spear of Adun)": [
   "icons/blizzard/btn-ability-spearofadun-shieldovercharge.png"
  ],
+ "Shield Overload (Artanis Passive)": [
+  "icons/original/btn-ability-shield-overload.png"
+ ],
  "Shield of the Dominion (Son of Korhal)": [
   "icons/original/btn-upgrade-terran-marine-mengsk-shield.png"
  ],
@@ -2470,6 +2616,10 @@
  ],
  "Shockwave (Adept)": [
   "icons/blizzard/btn-upgrade-protoss-fenix-adept-recochetglaiveupgraded.png"
+ ],
+ "Shockwave Artillery (Night Wolf)": [
+  "icons/original/btn-upgrade-terran-shockwave-artillery.png",
+  "icons/blizzard/btn-upgrade-raynor-shockwavemissilebattery.png"
  ],
  "Shockwave Missile Battery (Banshee)": [
   "icons/blizzard/btn-upgrade-raynor-shockwavemissilebattery.png"
@@ -2485,9 +2635,6 @@
  ],
  "Shroud of Adun (Dark Templar)": [
   "icons/blizzard/talent-vorazun-level01-shadowstalk.png"
- ],
- "Side Missiles (Caladrius)": [
-  "icons/original/btn-side-missiles.png"
  ],
  "Siege Breakers": [
   "icons/original/btn-unit-terran-siegetankmercenary-tank.png"
@@ -2525,11 +2672,17 @@
  "Slayer": [
   "icons/original/btn-unit-protoss-stalker-taldarim-collection-ds.png"
  ],
+ "Smart Servos (Blackhammer)": [
+  "icons/blizzard/btn-upgrade-mengsk-armory-smartservos.png"
+ ],
  "Smart Servos (Hellion)": [
   "icons/blizzard/btn-upgrade-terran-transformationservos.png"
  ],
  "Smart Servos (Liberator)": [
   "icons/blizzard/btn-upgrade-terran-transformationservos.png"
+ ],
+ "Smart Servos (Shock Division)": [
+  "icons/blizzard/btn-upgrade-mengsk-armory-smartservos.png"
  ],
  "Smart Servos (Siege Tank)": [
   "icons/blizzard/btn-upgrade-terran-transformationservos.png"
@@ -2569,9 +2722,6 @@
  ],
  "Soul Augmentation (Supplicant)": [
   "icons/blizzard/btn-upgrade-protoss-alarak-supplicantextrashields.png"
- ],
- "Soul-Forged Conduits (Tal'darim Mothership)": [
-  "icons/blizzard/btn-upgrade-protoss-alarak-supplicantsacrifice.png"
  ],
  "Sovereign Neosteel (Aegis Guard)": [
   "icons/original/btn-upgrade-sovereign-neosteel.png"
@@ -2685,6 +2835,9 @@
  "Strategic Retreat (Avenger)": [
   "icons/blizzard/btn-upgrade-protoss-adeptshieldupgrade.png"
  ],
+ "Strength in Unity (Artanis Ability)": [
+  "icons/original/btn-ability-protoss-strength-in-unity.png"
+ ],
  "Structure Armor (Terran)": [
   "icons/blizzard/btn-upgrade-terran-buildingarmor.png"
  ],
@@ -2718,6 +2871,9 @@
  "Supply Efficiency (Scout)": [
   "icons/blizzard/talent-artanis-level14-startingmaxsupply.png"
  ],
+ "Suppression Pulse (Artanis Ability)": [
+  "icons/original/btn-ability-suppression-pulse.png"
+ ],
  "Surface Stabilizer (Oracle)": [
   "icons/original/btn-unit-protoss-oracleground.png"
  ],
@@ -2743,9 +2899,6 @@
   "icons/blizzard/btn-ability-zerg-dehaka-healingaura.png",
   "icons/blizzard/btn-ability-zerg-transfusion-color.png"
  ],
- "Symbol Of Unity (Aiur Mothership)": [
-  "icons/original/btn-upgrade-protoss-symbolofunity.png"
- ],
  "Tac Nuke Strike (Nova Ability)": [
   "icons/blizzard/btn-ability-terran-nuclearstrike-color.png"
  ],
@@ -2767,8 +2920,17 @@
  "Targeting Optics (Cyclone)": [
   "icons/blizzard/btn-upgrade-swann-targetingoptics.png"
  ],
+ "Tassadar's Teachings (Artanis Aspect)": [
+  "icons/original/btn-upgrade-protoss-tassadars-teachings.png"
+ ],
+ "Tech Reactor (Terran)": [
+  "icons/original/btn-building-terran-techreactor.png"
+ ],
  "Tectonic Destabilizers (Tempest)": [
   "icons/blizzard/btn-ability-protoss-disruptionblast.png"
+ ],
+ "Tempered in Twilight (Artanis Passive)": [
+  "icons/blizzard/btn-ability-protoss-shadowblade.png"
  ],
  "Tempest": [
   "icons/blizzard/btn-unit-protoss-tempest-purifier.png"
@@ -2794,6 +2956,11 @@
  "Thor": [
   "icons/blizzard/btn-unit-terran-thor.png"
  ],
+ "Time Field Modules (Aiur/Purifier/Tal'darim Mothership)": [
+  "icons/original/btn-ability-protoss-timewarp-blue.png",
+  "icons/original/btn-ability-protoss-timewarp-orange.png",
+  "icons/blizzard/btn-ability-protoss-timewarp-red.png"
+ ],
  "Time Stop (Spear of Adun)": [
   "icons/blizzard/btn-ability-spearofadun-timestop.png"
  ],
@@ -2811,6 +2978,9 @@
  ],
  "Transcendence (Archon)": [
   "icons/blizzard/btn-ability-protoss-astralwind.png"
+ ],
+ "Transport Hook (Siege Tank)": [
+  "icons/blizzard/btn-ability-tychus-medivac.png"
  ],
  "Trapdoor Adaptation (Defiler)": [
   "icons/blizzard/btn-upgrade-zerg-burrowmove.png"
@@ -2848,6 +3018,9 @@
  "U-238 Rounds (Reaper)": [
   "icons/original/btn-techupgrade-terran-u238rounds-color.png"
  ],
+ "U-238 Shells (Marine)": [
+  "icons/original/btn-techupgrade-terran-u238rounds-color.png"
+ ],
  "UED Missile Technology (Liberator)": [
   "icons/original/btn-ued-rocketry-technology.png"
  ],
@@ -2868,6 +3041,9 @@
  ],
  "Valkyrie": [
   "icons/original/btn-unit-terran-valkyrie@scbw.png"
+ ],
+ "Valor of the Firstborn (Artanis Passive)": [
+  "icons/original/btn-upgrade-firstborns-resolve.png"
  ],
  "Valorous Resolve (Aiur Mothership)": [
   "icons/original/btn-ability-protoss-emergencywarp-aiur.png"
@@ -2917,11 +3093,15 @@
  "Void Ray": [
   "icons/blizzard/btn-unit-protoss-warpray.png"
  ],
+ "Voltaic Shock (Artanis Ability)": [
+  "icons/original/btn-ability-voltaic-surge.png"
+ ],
  "Vorazun's Teachings (Centurion)": [
   "icons/blizzard/talent-vorazun-level03-shadowguarddetectionsuppression.png"
  ],
- "Vulcan Blaster (Oppressor)": [
-  "icons/original/btn-ability-protoss-vulcanblaster.png"
+ "Vulcan Booster (Oppressor)": [
+  "icons/original/btn-ability-protoss-vulcanblaster.png",
+  "icons/blizzard/btn-upgrade-protoss-alarak-supplicantsacrifice-lightingstrike.png"
  ],
  "Vulture": [
   "icons/blizzard/btn-unit-terran-vulture.png"
@@ -2977,7 +3157,9 @@
   "icons/blizzard/btn-unit-zerg-ultralisk-remastered.png"
  ],
  "Wormhole Modules (Aiur/Purifier/Tal'darim Mothership)": [
-  "icons/original/btn-ability-protoss-warpharmonization-taldarim.png"
+  "icons/original/btn-ability-protoss-warpharmonization-taldarim.png",
+  "icons/blizzard/btn-ability-protoss-massrecall.png",
+  "icons/blizzard/btn-ability-protoss-wormholetransit-color.png"
  ],
  "Wraith": [
   "icons/blizzard/btn-unit-terran-wraith.png"

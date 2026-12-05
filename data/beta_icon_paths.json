@@ -1,8 +1,8 @@
 {
   "meta": {
-    "timestamp": "2026-08-09",
-    "items": 1005,
-    "located": 956
+    "timestamp": "2026-12-05",
+    "items": 1051,
+    "located": 1010
   },
   "locations": {
     "Marine": [
@@ -441,8 +441,7 @@
     "Ballistic Flightsuit (Reaper)": [
       "assets\\textures\\btn-upgrade-mengsk-engineeringbay-dominionarmorlevel2.dds"
     ],
-    "Progressive Transport Hook (Siege Tank)": [
-      "assets\\textures\\btn-ability-mengsk-siegetank-flyingtankarmament.dds",
+    "Transport Hook (Siege Tank)": [
       "assets\\textures\\btn-ability-tychus-medivac.dds"
     ],
     "All-Terrain Treads (Siege Tank)": [
@@ -579,9 +578,7 @@
     "Trigger Override (Wraith)": [
       "assets\\textures\\btn-ability-hornerhan-wraith-attackspeed.dds"
     ],
-    "Internal Tech Module (Wraith)": [
-      "btn-upgrade-terran-internalizedtechmodule.dds"
-    ],
+    "Long-Range Tomahawk (Wraith)": [],
     "Resource Efficiency (Wraith)": [
       "btn-ability-hornerhan-salvagebonus.dds"
     ],
@@ -746,7 +743,7 @@
     ],
     "Progressive Augmented Thrusters (Planetary Fortress)": [
       "assets\\textures\\btn-ability-mengsk-siegetank-flyingtankarmament.dds",
-      "assets\\textures\\btn-ability-terran-liftoff.dds"
+      "assets\\textures\\btn-ability-terran-detectionconedebuff.dds"
     ],
     "Ibiks Tracking Scanners (Planetary Fortress)": [
       "assets\\textures\\btn-ability-terran-detectionconedebuff.dds"
@@ -859,7 +856,9 @@
     "Science Vessel": [
       "assets\\textures\\btn-unit-terran-sciencevessel.dds"
     ],
-    "Tech Reactor (Terran)": [],
+    "Tech Reactor (Terran)": [
+      "ap\\assets\\textures\\btn-building-terran-techreactor.dds"
+    ],
     "Orbital Strike (Barracks)": [
       "btn-research-terran-orbitalstrikerally.dds"
     ],
@@ -1092,6 +1091,24 @@
     "Sovereign Neosteel (Aegis Guard)": [
       "ap\\assets\\textures\\btn-upgrade-sovereign-neosteel.dds"
     ],
+    "Shockwave Artillery (Night Wolf)": [
+      "ap\\assets\\textures\\btn-upgrade-terran-shockwave-artillery.dds",
+      "assets\\textures\\btn-upgrade-raynor-shockwavemissilebattery.dds"
+    ],
+    "Preyseeker Missiles (Night Wolf)": [
+      "assets\\textures\\btn-upgrade-terran-nova-bansheemissilestrik.dds",
+      "assets\\textures\\btn-upgrade-terran-recalibratedexplosives.dds"
+    ],
+    "Energized Backlash (Night Wolf)": [
+      "assets\\textures\\btn-upgrade-stetmann-corruptormissileaoe.dds"
+    ],
+    "Elusive Rotors (Night Wolf)": [
+      "ap\\assets\\textures\\btn-upgrade-terran-evasive-rotors.dds",
+      "assets\\textures\\btn-upgrade-terran-hyperflightrotors.dds"
+    ],
+    "Smart Servos (Shock Division)": [
+      "assets\\textures\\btn-upgrade-mengsk-armory-smartservos.dds"
+    ],
     "Additional Starting Minerals": [
       "icon-mineral-nobg.dds"
     ],
@@ -1124,8 +1141,12 @@
     "Decreased Maximum Supply": [
       "ui_btn_generic_exclemation_red.dds"
     ],
-    "Ghost Spawn Trap": [],
-    "Void Duplicate Trap": [],
+    "Mineral Field Size": [],
+    "Vespene Geyser Size": [],
+    "Ghost Spawn Mutator": [],
+    "Void Duplicate Mutator": [],
+    "Enable Cloak for Mutators": [],
+    "Nydus Network Mutator": [],
     "Ghost Visor (Nova Equipment)": [
       "assets\\textures\\btn-upgrade-nova-equipment-ghostvisor.dds"
     ],
@@ -1184,6 +1205,85 @@
     "Tac Nuke Strike (Nova Ability)": [
       "assets\\textures\\btn-ability-terran-nuclearstrike-color.dds"
     ],
+    "Napalm Strike (Shock Division)": [
+      "ap\\assets\\textures\\btn-upgrade-terran-lava-strike.dds",
+      "assets\\textures\\btn-techupgrade-terran-bearclawnozzles.dds"
+    ],
+    "Retrofitted Cannons (Shock Division)": [
+      "ap\\assets\\textures\\btn-upgrade-terran-retrofitted-cannons.dds",
+      "assets\\textures\\btn-ability-mengsk-siegetank-shockandawe.dds",
+      "assets\\textures\\btn-upgrade-terran-vehicleweaponslevel1.dds"
+    ],
+    "Armament Stabilizers (Shock Division)": [
+      "assets\\textures\\btn-ability-mengsk-siegetank-flyingtankarmament.dds"
+    ],
+    "Moebius Shielding (Bulwark Company)": [
+      "ap\\assets\\textures\\btn-upgrade-defense-protocol.dds"
+    ],
+    "Ares-Class Targeting Add-on (Bulwark Company)": [
+      "ap\\assets\\textures\\btn-upgrade-terran-aresclasstargetingaddon.dds"
+    ],
+    "Jump Jets MKII (Bulwark Company)": [
+      "ap\\assets\\textures\\btn-upgrade-goliath-mengsk-cliff-jump.dds"
+    ],
+    "Anti-Air Countermeasures (Bulwark Company)": [
+      "assets\\textures\\btn-upgrade-terran-nova-superscience.dds"
+    ],
+    "Hammer of the Law (Blackhammer)": [
+      "ap\\assets\\textures\\btn-upgrade-hammer-of-the-law.dds"
+    ],
+    "Inferno Blitz (Blackhammer)": [
+      "assets\\textures\\btn-ability-hornerhan-wraith-attackspeed.dds",
+      "assets\\textures\\btn-ability-stetmann-corruptormissilebarrage.dds"
+    ],
+    "Smart Servos (Blackhammer)": [
+      "assets\\textures\\btn-upgrade-mengsk-armory-smartservos.dds"
+    ],
+    "Bulwark Field (Blackhammer)": [
+      "assets\\textures\\btn-ability-mengsk-thor-bigboycover.dds"
+    ],
+    "Resource Efficiency (Nukes)": [
+      "btn-ability-hornerhan-salvagebonus.dds"
+    ],
+    "Optimized Logistics (Nukes)": [
+      "btn-upgrade-terran-optimizedlogistics.dds"
+    ],
+    "Fission Propellant (Nukes)": [],
+    "Promotion Granted (Emperor's Shadow)": [
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds"
+    ],
+    "Promotion Granted (Bulwark Company)": [
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds",
+      "assets\\textures\\btn-upgrade-terran-nova-hellfiremissiles.dds"
+    ],
+    "Promotion Granted (Shock Division)": [
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds"
+    ],
+    "Promotion Granted (Blackhammer)": [
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds"
+    ],
+    "Promotion Granted (Night Wolf)": [
+      "ap\\assets\\textures\\btn-ability-terran-apocalypse-now.dds",
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds"
+    ],
+    "Promotion Granted (Son of Korhal)": [
+      "assets\\textures\\btn-ability-terran-haleoflead.dds",
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds"
+    ],
+    "Promotion Granted (Aegis Guard)": [
+      "assets\\textures\\btn-ability-mengsk-marauder-royalstimpack.dds",
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds"
+    ],
+    "Promotion Granted (Field Response Theta)": [
+      "assets\\textures\\btn-progression-mengsk-15-promotiongranted.dds"
+    ],
+    "U-238 Shells (Marine)": [
+      "ap\\assets\\textures\\btn-techupgrade-terran-u238rounds-color.dds"
+    ],
+    "Servo Coolant (Siege Tank)": [
+      "assets\\textures\\btn-unit-terran-siegetank.dds",
+      "assets\\textures\\btn-unit-terran-siegetanksiegemode.dds"
+    ],
     "Zergling": [
       "assets\\textures\\btn-unit-zerg-zergling.dds"
     ],
@@ -1224,8 +1324,7 @@
       "assets\\textures\\btn-unit-zerg-corruptor.dds"
     ],
     "Scourge": [
-      "assets\\textures\\btn-unit-zerg-scourge.dds",
-      "assets\\textures\\talent-zagara-level04-scourgeresearchbundle.dds"
+      "assets\\textures\\btn-unit-zerg-scourge.dds"
     ],
     "Brood Queen": [
       "assets\\textures\\btn-unit-zerg-classicqueen.dds"
@@ -1921,6 +2020,12 @@
       "ap\\assets\\textures\\btn-upgrade-zerg-writhing-amalgamation.dds",
       "assets\\textures\\btn-unit-zerg-roachlings.dds"
     ],
+    "Consume (Infestor)": [
+      "assets\\textures\\btn-ability-zerg-consume.dds"
+    ],
+    "Neural Parasite (Infestor)": [
+      "assets\\textures\\btn-ability-zerg-neuralparasite-color.dds"
+    ],
     "10 Kerrigan Levels": [
       "btn-ability-kerrigan-revive.dds"
     ],
@@ -2263,6 +2368,12 @@
     "Shield Battery": [
       "assets\\textures\\btn-building-protoss-shieldbattery.dds"
     ],
+    "Psi Spire": [
+      "ap\\assets\\textures\\btn-protoss-psispire.dds"
+    ],
+    "Launch Bay": [
+      "ap\\assets\\textures\\btn-protoss-launchbay.dds"
+    ],
     "Blood Shield (Supplicant)": [
       "assets\\textures\\btn-upgrade-protoss-alarak-supplicantarmor.dds"
     ],
@@ -2557,11 +2668,21 @@
     "Entropic Reversal (Pulsar)": [
       "assets\\textures\\btn-ability-protoss-stasistrap.dds"
     ],
-    "Time Field Modules (Aiur/Purifier/Tal'darim Mothership)": [],
-    "Wormhole Modules (Aiur/Purifier/Tal'darim Mothership)": [
-      "ap\\assets\\textures\\btn-ability-protoss-warpharmonization-taldarim.dds"
+    "Time Field Modules (Aiur/Purifier/Tal'darim Mothership)": [
+      "ap\\assets\\textures\\btn-ability-protoss-timewarp-blue.dds",
+      "ap\\assets\\textures\\btn-ability-protoss-timewarp-orange.dds",
+      "assets\\textures\\btn-ability-protoss-timewarp-red.dds"
     ],
-    "Hangar Installations (Aiur/Purifier/Tal'darim Mothership)": [],
+    "Wormhole Modules (Aiur/Purifier/Tal'darim Mothership)": [
+      "ap\\assets\\textures\\btn-ability-protoss-warpharmonization-taldarim.dds",
+      "assets\\textures\\btn-ability-protoss-massrecall.dds",
+      "assets\\textures\\btn-ability-protoss-wormholetransit-color.dds"
+    ],
+    "Hangar Installations (Aiur/Purifier/Tal'darim Mothership)": [
+      "ap\\assets\\textures\\btn-ability-protoss-carrierrepairdrones-purifier.dds",
+      "assets\\textures\\btn-ability-protoss-carrierrepairdrones.dds",
+      "assets\\textures\\btn-unit-collection-taldarim-interceptor.dds"
+    ],
     "Astral Restoration (Aiur Mothership)": [
       "assets\\textures\\btn-ability-protoss-astralwind.dds"
     ],
@@ -2571,25 +2692,17 @@
     "Summon Death Fleet (Tal'darim Mothership)": [
       "assets\\textures\\btn-upgrade-protoss-alarak-improveddeathfleet.dds"
     ],
-    "Harmonized Feedback Conductors (Aiur Mothership)": [
-      "assets\\textures\\btn-ability-protoss-feedbackaoe-color.dds"
-    ],
-    "Khalai Shield Rechargers (Aiur Mothership)": [
-      "assets\\textures\\talent-vorazun-level07-improvedshieldregeneration.dds"
-    ],
-    "Symbol Of Unity (Aiur Mothership)": [
-      "ap\\assets\\textures\\btn-upgrade-protoss-symbolofunity.dds"
-    ],
-    "Cybros Shielding (Purifier Mothership)": [
-      "ap\\assets\\textures\\btn-ability-protoss-purifier-shield-ex2.dds"
-    ],
+    "Feedback Conductors (Aiur Mothership)": [],
+    "Khalai Shield Rechargers (Aiur Mothership)": [],
+    "Symbol Of Unity (Aiur Mothership)": [],
+    "Cybros Shielding (Purifier Mothership)": [],
     "Accelerated Warp (Oppressor)": [
       "ap/Assets/Textures/btn-accelerated-warp.dds"
     ],
     "Armor Melting Blasters (Oppressor)": [
       "ap\\assets\\textures\\btn-armor-metling-blasters.dds"
     ],
-    "Side Missiles (Caladrius)": [
+    "Extra Missiles (Caladrius)": [
       "ap\\assets\\textures\\btn-side-missiles.dds"
     ],
     "Structure Targeting (Caladrius)": [
@@ -2601,9 +2714,8 @@
     "Null Shroud (Mist Wing)": [
       "ap\\assets\\textures\\btn-null-shroud.dds"
     ],
-    "Pilot (Mist Wing)": [
-      "assets\\textures\\btn-ability-protoss-veilofshadowsvorazun.dds",
-      "assets\\textures\\btn-ability-terran-unloadall.dds"
+    "Pilot Training (Mist Wing)": [
+      "assets\\textures\\btn-ability-protoss-veilofshadowsvorazun.dds"
     ],
     "Blink Overdrive (Instigator)": [
       "assets\\textures\\btn-ability-zeratul-darkarchon-maelstrom.dds"
@@ -2623,21 +2735,11 @@
     "Bargain Bin Prices (Reaver)": [
       "ap/assets/textures/icon-bargain-bin-prices.dds"
     ],
-    "Amplified Power Rerouter (Purifier Mothership)": [
-      "ap\\assets\\textures\\btn-upgrade-protoss-purifier-sentry-optimizedemittersresearch-orange.dds"
-    ],
-    "Purified Embers (Purifier Mothership)": [
-      "assets\\textures\\btn-upgrade-protoss-fenix-dragoonovercharge.dds"
-    ],
-    "Shadow of Death (Tal'darim Mothership)": [
-      "ap\\assets\\textures\\alarakdeath_ingame_heroportrait.dds"
-    ],
-    "Soul-Forged Conduits (Tal'darim Mothership)": [
-      "assets\\textures\\btn-upgrade-protoss-alarak-supplicantsacrifice.dds"
-    ],
-    "Blood-Fused Particles (Tal'darim Mothership)": [
-      "ap\\assets\\textures\\btn-ability-protoss-orbitalthermallance-taldarim.dds"
-    ],
+    "Energized Network (Purifier Mothership)": [],
+    "Purified Embers (Purifier Mothership)": [],
+    "Shadow of Death (Tal'darim Mothership)": [],
+    "Soul-Forged Conduits (Tal'darim Mothership)": [],
+    "Blood-Fused Particles (Tal'darim Mothership)": [],
     "Surface Stabilizer (Oracle)": [
       "ap\\assets\\textures\\btn-unit-protoss-oracleground.dds"
     ],
@@ -2735,9 +2837,7 @@
       "assets\\textures\\btn-ability-kerrigan-chainreaction.dds"
     ],
     "Eternal Duty (Mirage)": [
-      "ap\\assets\\textures\\btn-immortal-eternalduty.dds",
-      "assets\\textures\\btn-ability-protoss-massrecall.dds",
-      "assets\\textures\\btn-building-protoss-fleetbeacon.dds"
+      "ap\\assets\\textures\\btn-immortal-eternalduty.dds"
     ],
     "Phase Alignment (Mirage)": [
       "ap\\assets\\textures\\btn-mirage-phasealignment.dds"
@@ -2763,6 +2863,33 @@
     ],
     "Terrazine Injectors (Skirmisher)": [
       "assets\\textures\\btn-upgrade-protoss-alarak-dashrange&amp;cdr.dds"
+    ],
+    "Repulsor Shell (Photon Cannon)": [
+      "assets\\textures\\btn-ability-zeratul-photoncannon-shadeprojection.dds"
+    ],
+    "Phase Cannon (Photon Cannon)": [
+      "assets\\textures\\btn-ability-protoss-phasecannon.dds"
+    ],
+    "Rapid Power Cycling (Khaydarin Monolith)": [
+      "assets\\textures\\btn-ability-zeratul-darktemplar-voidfury.dds"
+    ],
+    "Khaydarin Surge (Khaydarin Monolith)": [
+      "assets\\textures\\btn-upgrade-protoss-alarak-stunnonheroicenemies.dds"
+    ],
+    "Power Grid Stabilizer (Psi Spire)": [
+      "assets\\textures\\btn-ability-zeratul-avatarofform-psionicgale.dds"
+    ],
+    "Electromagnetic Disruption (Psi Spire)": [
+      "ap\\assets\\textures\\btn-ability-protoss-psistorm-cripple.dds"
+    ],
+    "Graviton Catapult (Launch Bay)": [
+      "assets\\textures\\btn-upgrade-protoss-gravitoncatapult.dds"
+    ],
+    "Focused Lens (Launch Bay)": [
+      "assets\\textures\\btn-ability-zeratul-stalker-vengeanceofthevoid.dds"
+    ],
+    "Extended Thermal Lance (Colossus)": [
+      "assets\\textures\\btn-upgrade-protoss-extendedthermallance.dds"
     ],
     "Whirlwind (Zealot)": [
       "assets\\textures\\btn-ability-protoss-whirlwind.dds"
@@ -2908,8 +3035,9 @@
     "Mobile Power Field (Purifier Mothership)": [
       "ap\\assets\\textures\\btn-upgrade-purifier-pylonpower.dds"
     ],
-    "Vulcan Blaster (Oppressor)": [
-      "ap\\assets\\textures\\btn-ability-protoss-vulcanblaster.dds"
+    "Vulcan Booster (Oppressor)": [
+      "ap\\assets\\textures\\btn-ability-protoss-vulcanblaster.dds",
+      "assets\\textures\\btn-upgrade-protoss-alarak-supplicantsacrifice-lightingstrike.dds"
     ],
     "Corona Beam (Caladrius)": [
       "ap\\assets\\textures\\btn-ability-protoss-coronabeam.dds"
@@ -2924,8 +3052,8 @@
       "assets\\textures\\btn-ability-spearofadun-chronosurge.dds"
     ],
     "Progressive Proxy Pylon (Spear of Adun)": [
-      "assets\\textures\\btn-ability-spearofadun-warpinreinforcements.dds",
-      "btn-ability-spearofadun-deploypylon.dds"
+      "assets\\textures\\btn-ability-spearofadun-deploypylon.dds",
+      "assets\\textures\\btn-ability-spearofadun-warpinreinforcements.dds"
     ],
     "Pylon Overcharge (Spear of Adun)": [
       "assets\\textures\\btn-ability-protoss-purify.dds"
@@ -3039,25 +3167,71 @@
     "Augmented Shields (Protoss)": [
       "assets\\textures\\btn-upgrade-protoss-adeptshieldupgrade.dds"
     ],
-    "Lightning Dash (Artanis Ability)": [],
-    "Phase Prism (Artanis Ability)": [],
-    "Valor of the Firstborn (Artanis Passive)": [],
-    "Voltaic Shock (Artanis Ability)": [],
-    "Astral Wind (Artanis Ability)": [],
-    "Shield Overload (Artanis Passive)": [],
-    "Resurgence (Artanis Passive)": [],
-    "Psionic Assault (Artanis Passive)": [],
-    "Force of Will (Artanis Passive)": [],
-    "Tempered in Twilight (Artanis Passive)": [],
-    "Strength in Unity (Artanis Ability)": [],
-    "Suppression Pulse (Artanis Ability)": [],
-    "Exterminate (Artanis Aspect)": [],
-    "Malash's Malevolence (Artanis Aspect)": [],
-    "Cleansing Smite (Artanis Aspect)": [],
-    "Clolarion's Confidence (Artanis Aspect)": [],
-    "Shadow Slice (Artanis Aspect)": [],
-    "Raszagal's Rhythm (Artanis Aspect)": [],
-    "Blade Waltz (Artanis Aspect)": [],
-    "Tassadar's Teachings (Artanis Aspect)": []
+    "Lightning Dash (Artanis Ability)": [
+      "assets\\textures\\btn-ability-protoss-lightningdash.dds"
+    ],
+    "Phase Prism (Artanis Ability)": [
+      "ap\\assets\\textures\\btn-ability-phase-prism.dds"
+    ],
+    "Valor of the Firstborn (Artanis Passive)": [
+      "ap\\assets\\textures\\btn-upgrade-firstborns-resolve.dds"
+    ],
+    "Voltaic Shock (Artanis Ability)": [
+      "ap\\assets\\textures\\btn-ability-voltaic-surge.dds"
+    ],
+    "Astral Wind (Artanis Ability)": [
+      "assets\\textures\\btn-ability-protoss-astralwind.dds"
+    ],
+    "Shield Overload (Artanis Passive)": [
+      "ap\\assets\\textures\\btn-ability-shield-overload.dds"
+    ],
+    "Resurgence (Artanis Passive)": [
+      "assets\\textures\\btn-ability-protoss-resurgence.dds"
+    ],
+    "Psionic Assault (Artanis Passive)": [
+      "ap\\assets\\textures\\btn-ability-exterminate.dds",
+      "assets\\textures\\btn-upgrade-protoss-airweaponslevel0.dds",
+      "assets\\textures\\btn-upgrade-protoss-airweaponslevel3.dds"
+    ],
+    "Force of Will (Artanis Passive)": [
+      "assets\\textures\\btn-ability-protoss-forceofwill.dds"
+    ],
+    "Tempered in Twilight (Artanis Passive)": [
+      "assets\\textures\\btn-ability-protoss-shadowblade.dds"
+    ],
+    "Strength in Unity (Artanis Ability)": [
+      "ap\\assets\\textures\\btn-ability-protoss-strength-in-unity.dds"
+    ],
+    "Suppression Pulse (Artanis Ability)": [
+      "ap\\assets\\textures\\btn-ability-suppression-pulse.dds"
+    ],
+    "Exterminate (Artanis Aspect)": [
+      "ap\\assets\\textures\\btn-ability-exterminate.dds",
+      "ap\\assets\\textures\\btn-upgrade-protoss-malash.dds"
+    ],
+    "Malash's Malevolence (Artanis Aspect)": [
+      "ap\\assets\\textures\\btn-upgrade-protoss-malash.dds"
+    ],
+    "Cleansing Smite (Artanis Aspect)": [
+      "ap\\assets\\textures\\btn-ability-protoss-cleansing-smite.dds",
+      "ap\\assets\\textures\\btn-ability-protoss-clolarion.dds"
+    ],
+    "Clolarion's Confidence (Artanis Aspect)": [
+      "ap\\assets\\textures\\btn-ability-protoss-clolarion.dds"
+    ],
+    "Shadow Slice (Artanis Aspect)": [
+      "assets\\textures\\btn-ability-protoss-veilofshadowsvorazun.dds",
+      "assets\\textures\\btn-ability-zeratul-hero-shadowcleave.dds"
+    ],
+    "Raszagal's Rhythm (Artanis Aspect)": [
+      "assets\\textures\\btn-ability-protoss-veilofshadowsvorazun.dds"
+    ],
+    "Blade Waltz (Artanis Aspect)": [
+      "ap\\assets\\textures\\btn-ability-blade-dash.dds",
+      "ap\\assets\\textures\\btn-upgrade-protoss-tassadars-teachings.dds"
+    ],
+    "Tassadar's Teachings (Artanis Aspect)": [
+      "ap\\assets\\textures\\btn-upgrade-protoss-tassadars-teachings.dds"
+    ]
   }
 }
