@@ -15,6 +15,7 @@ Parse Archipelago mod files to discover the linkage from item data to icon filen
 # ButtonData.xml: (name, "button") --> icon
 
 from typing import *
+from dataclasses import dataclass, field
 import json
 import os
 import re
@@ -29,21 +30,28 @@ class ItemId(NamedTuple):
     category: str
     index: int
 
-class GalaxyItem(NamedTuple):
-    galaxy_type: Literal['unit', 'upgrade', 'ability']
-    name: str
-    index: int | None = None
+
+@dataclass(slots=True)
+class GalaxyItem:
+    race: Literal['Terran', 'Zerg', 'Protoss']
+    item_type: Literal['Unit', 'Upgrade', 'Item', 'Progressive']
+    index: int
+    upgrades: list[str]
+    function: str = ''
+
 
 def get_item_data(paths: Paths) -> dict[str, dict]:
     with open(paths.item_data, 'r') as fp:
         return json.load(fp)
 
+
 def get_item_numbers(item_data: dict[str, dict]) -> dict[str, ItemId]:
     return {
         item_name: ItemId(
-            item['race'].lower(),
+            item['race'].title(),
             item['type'].replace(' ', ''),
-            item['number'])
+            item['index'],
+        )
         for item_name, item in item_data.items()
     }
 
@@ -54,108 +62,121 @@ class ArrayType(enum.IntEnum):
     WeaponArmour = 4
 
 
-def parse_galaxy_file(galaxy_path: str) -> Dict[ItemId, List[GalaxyItem]]:
+def parse_galaxy_file(galaxy_path: str) -> dict[ItemId, list[str]]:
     with open(galaxy_path, 'r') as fp:
         lines = fp.readlines()
-    function_unlocks: dict[str, List[GalaxyItem]] = {}
-    function_to_category: dict[str, ItemId] = {}
-    unlocked_times = {}
+
+    register_pattern = re.compile(r'\s*AP_Register(Terran|Protoss|Zerg)(Unit|Upgrade|Item|Progressive)(Func)?\((\d+),\s*([^,]+)(.*)')
+    function_start_pattern = re.compile(r'(?:static )?void (\w+)')
+    upgrade_pattern = re.compile(r'TechTreeUpgradeAddLevel\(\w+, "(\w+)"')
+
+    brace_level = 0
     current_function = ''
-    bit_array_line = -3
-    race = ''
-    category = ''
-    function_name_pattern = re.compile(r'^void (\w+)')
-    unlock_function_pattern = re.compile(r'libABFE498B_gf_AP_Triggers_unlock(Zerg|Terran|Protoss)(.*)')
-    unlock_unit_pattern = re.compile(r'^\s*TechTreeUnitAllow\(lp_player,\s*"(AP_[^"]+)",\s*true\)')
-    unlock_upgrade_pattern = re.compile(r'^\s*libNtve_gf_SetUpgradeLevelForPlayer\(lp_player,\s*"(AP_[^"]+)"')
-    unlock_ability_pattern = re.compile(r'^\s*TechTreeAbilityAllow\(lp_player,\s*AbilityCommand\("(AP_[^"]+)",\s*(\d+)\),\s*true')
-    UNLOCK_ARRAY_START = 'processBitsInBitArray'
-    UNLOCK_PROGRESSIVE_ARRAY_START = 'ap_triggers_processUpgrades'
-    UNLOCK_WA_UPGRADES_START = 'ap_triggers_processWeaponArmorUpgrades'
-    array_type = ArrayType.Basic
+    galaxy_items: list[GalaxyItem] = []
+    function_to_upgrades: dict[str, list[str]] = {
+        "SoAProxyPylonFunc": ["AP_SOAProxyPylon", "AP_SOAWarpInReinforcements"],
+    }
+
     for line_number, line in enumerate(lines, start=1):
-        if match := re.match(function_name_pattern, line):
-            current_function = match.group(1)
-        elif UNLOCK_ARRAY_START in line:
-            array_type = ArrayType.Basic
-            bit_array_line += 1
-            assert current_function
-            match = re.match(unlock_function_pattern, current_function)
-            race = match.group(1).lower()
-            category = (match.group(2)
-                .replace('Units', 'Unit')
-                .replace('Units2', 'Unit2')
-                .replace('Mercenaries', 'Mercenary')
-                .replace('Buildings', 'Building')
-                .replace('Upgrades', 'Upgrade')
-                .replace('Upgrades2', 'Upgrade2')
-                .replace('KerriganAbilities', 'Ability')
-            )
-        elif UNLOCK_PROGRESSIVE_ARRAY_START in line:
-            array_type = ArrayType.Progressive
-            bit_array_line += 1
-            assert current_function
-            match = re.match(unlock_function_pattern, current_function)
-            race = match.group(1).lower()
-            category = (match.group(2)
-                .replace('ProgressiveUpgrades', 'Progressive')
-                .replace('Upgrades', 'Upgrade')
-            )
-        elif UNLOCK_WA_UPGRADES_START in line:
-            array_type = ArrayType.WeaponArmour
-            bit_array_line += 1
-            assert current_function
-            match = re.match(unlock_function_pattern, current_function)
-            assert match
-            race = match.group(1).lower()
-            category = 'Upgrade'
-        elif bit_array_line > -3 and ')' not in line:
-            assert race
-            assert category
-            if bit_array_line >= 0:
-                function_name = line.split('//', 1)[0].strip().split(',', 1)[0]
-                if 'Consumer_sig' not in function_name:
-                    function_to_category[function_name] = ItemId(race, category, bit_array_line)
-                bit_array_line += array_type
-            else:
-                # count through lp_player, lp_bitArrayValue arguments
-                bit_array_line += 1
-        elif bit_array_line > -3:
-            bit_array_line = -3
-            race = ''
-            category = ''
-        elif line.startswith('}'):
+        line = line.strip()
+        uncommented_line = line.split('//', 1)[0].rstrip()
+        if uncommented_line.endswith('{'):
+            brace_level += 1
+        elif uncommented_line.startswith('}'):
+            brace_level -= 1
+        if brace_level == 0 and current_function:
             current_function = ''
-        elif match := re.match(unlock_unit_pattern, line):
-            assert current_function
-            if 'DefaultTech' in current_function: continue
-            function_unlocks.setdefault(current_function, []).append(GalaxyItem('unit', match.group(1)))
-            unlocked_times.setdefault((match.group(1), None), 0)
-            unlocked_times[match.group(1), None] += 1
-        elif match := re.match(unlock_upgrade_pattern, line):
-            if not current_function:
-                continue
-            if 'DefaultTech' in current_function: continue
-            function_unlocks.setdefault(current_function, []).append(GalaxyItem('upgrade', match.group(1)))
-            unlocked_times.setdefault((match.group(1), None), 0)
-            unlocked_times[match.group(1), None] += 1
-        elif match := re.match(unlock_ability_pattern, line):
-            assert current_function, f".galaxy line {line_number}"
-            if 'DefaultTech' in current_function: continue
-            abil_index = int(match.group(2))
-            function_unlocks.setdefault(current_function, []).append(GalaxyItem('ability', match.group(1), abil_index))
-            unlocked_times.setdefault((match.group(1), abil_index), 0)
-            unlocked_times[match.group(1), abil_index] += 1
-    result = {}
-    # Multi-unlock overrides
-    unlocked_times["AP_HiveMindEmulator", None] = 1
-    unlocked_times["AP_PsiDisruptor", None] = 1
-    unlocked_times["AP_MothershipPurifierPowerSource", None] = 1
-    for function, category in function_to_category.items():
-        unlocks = function_unlocks[function]
-        unlocks = [u for u in unlocks if unlocked_times[u.name, u.index] == 1]
-        assert len(unlocks), f'function {function} has no unique items'
-        result[category] = unlocks
+
+        if match := re.match(register_pattern, line):
+            race = match.group(1)
+            item_type = match.group(2)
+            is_func = match.group(3)
+            item_index = match.group(4)
+            upgrade_name = match.group(5)
+            rest = match.group(6)
+            function_name = ''
+            if item_type == 'Progressive' and is_func:
+                function_name = upgrade_name.split(')', 1)[0]
+                upgrades = []
+            elif item_type == 'Progressive':
+                assert upgrade_name.startswith('"')
+                upgrades = [
+                    upgrade_name[1:].split('"', 1)[0],
+                    rest.split('"', 2)[1],
+                ]
+            elif item_type == 'Upgrade':
+                function_name = upgrade_name.split(')', 1)[0]
+                upgrades = []
+            else:
+                if upgrade_name.startswith('"'):
+                    upgrades = [upgrade_name[1:].split('"', 1)[0]]
+                else:
+                    upgrades = []
+                if is_func:
+                    assert ' ' in rest, f"line {line_number}"
+                    assert ')' in rest, f"line {line_number}"
+                    function_name = rest.split(' ', 1)[1].split(')', 1)[0]
+                    assert function_name.isidentifier(), f"line {line_number}: {function_name}"
+            galaxy_items.append(GalaxyItem(race, item_type, int(item_index), upgrades, function_name))
+        elif match := re.match(function_start_pattern, line):
+            assert not current_function, f"line {line_number}, current={current_function}"
+            current_function = match.group(1)
+        elif match := re.match(upgrade_pattern, line):
+            assert current_function, f"line {line_number}, bracelevel={brace_level}"
+            function_to_upgrades.setdefault(current_function, []).append(match.group(1))
+    result: dict[ItemId, list[str]] = {}
+    for galaxy_item in galaxy_items:
+        if not galaxy_item.upgrades:
+            assert galaxy_item.function, galaxy_item
+            galaxy_item.upgrades = function_to_upgrades.get(galaxy_item.function, [])
+        item_id = ItemId(galaxy_item.race, galaxy_item.item_type, galaxy_item.index)
+        assert item_id not in result
+        result[item_id] = galaxy_item.upgrades
+
+        # Overrides
+        if galaxy_item.upgrades and galaxy_item.upgrades[0].startswith('AP_HiveMindEmulator'):
+            result[item_id].append('AP_UnlockHiveMindEmulator')
+        if galaxy_item.item_type == 'Upgrade':
+            if galaxy_item.race == 'Terran':
+                if galaxy_item.index == 0:
+                    result[item_id].extend(f'AP_TerranInfantryWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 4:
+                    result[item_id].extend(f'AP_TerranInfantryArmorsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 8:
+                    result[item_id].extend(f'AP_TerranVehicleWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 12:
+                    result[item_id].extend(f'AP_TerranVehicleArmorsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 16:
+                    result[item_id].extend(f'AP_TerranShipWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 20:
+                    result[item_id].extend(f'AP_TerranShipArmorsLevel{x}' for x in range(1, 6))
+                else:
+                    assert False, galaxy_item
+            elif galaxy_item.race == 'Zerg':
+                if galaxy_item.index == 0:
+                    result[item_id].extend(f'AP_ZergMeleeWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 4:
+                    result[item_id].extend(f'AP_ZergMissileWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 8:
+                    result[item_id].extend(f'AP_ZergGroundArmorsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 12:
+                    result[item_id].extend(f'AP_ZergFlyerWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 16:
+                    result[item_id].extend(f'AP_ZergFlyerArmorsLevel{x}' for x in range(1, 6))
+                else:
+                    assert False, galaxy_item
+            elif galaxy_item.race == 'Protoss':
+                if galaxy_item.index == 0:
+                    result[item_id].extend(f'AP_ProtossGroundWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 4:
+                    result[item_id].extend(f'AP_ProtossGroundArmorsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 8:
+                    result[item_id].extend(f'AP_ProtossAirWeaponsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 12:
+                    result[item_id].extend(f'AP_ProtossAirArmorsLevel{x}' for x in range(1, 6))
+                elif galaxy_item.index == 16:
+                    result[item_id].extend(f'AP_ProtossShieldsLevel{x}' for x in range(1, 6))
+
     return result
 
 
@@ -179,6 +200,7 @@ def parse_upgrade_data(upgrade_data_path: str) -> Dict[str, str|None]:
             result[current_upgrade] = current_icon
     return result
 
+
 def parse_button_data(button_data_path: str) -> Dict[str, str|None]:
     """button -> icon"""
     with open(button_data_path, 'r') as fp:
@@ -201,6 +223,7 @@ def parse_button_data(button_data_path: str) -> Dict[str, str|None]:
         elif '</CButton>' in line:
             current_button = ''
     return result
+
 
 def parse_unit_data(unit_data_path: str) -> tuple[dict[str, list[str]], dict[str, set[str]]]:
     """ability -> button, requirement -> button"""
@@ -258,6 +281,7 @@ def parse_unit_data(unit_data_path: str) -> tuple[dict[str, list[str]], dict[str
             last_face = ''
     return (ability_to_button, requirement_to_button)
 
+
 def parse_behaviour_data(behaviour_data_path: str) -> dict[str, str]:
     """validator -> icon"""
     with open(behaviour_data_path, 'r') as fp:
@@ -292,6 +316,7 @@ def parse_behaviour_data(behaviour_data_path: str) -> dict[str, str]:
             hidden = False
     return validator_to_icon
 
+
 def parse_validator_data(validator_data_path: str) -> dict[str, str]:
     """requirement -> validator"""
     with open(validator_data_path, 'r') as fp:
@@ -324,95 +349,111 @@ def parse_validator_data(validator_data_path: str) -> dict[str, str]:
     return requirement_to_validator
 
 
-def parse_abil_data(abil_data_path: str) -> tuple[dict[str, list[str]], dict[str, list[str]], dict[str, list[str]]]:
+def parse_abil_data(
+    abil_data_path: str
+) -> (
+    tuple[dict[str, list[str]],  # unit to ability
+    dict[str, list[str]],  # requirement to train button
+    dict[str, list[str]]]  # requirement to ability
+):
     """unit -> ability (train), requirement -> button, requirement -> ability"""
     with open(abil_data_path, 'r') as fp:
         lines = fp.readlines()
-    unit_to_ability: dict[str, list[str]] = {}
-    requirement_to_button: dict[str, list[str]] = {}
+    unit_to_train_ability: dict[str, list[str]] = {}
+    requirement_to_default_button: dict[str, list[str]] = {}
     requirement_to_ability: dict[str, list[str]] = {}
     current_ability_stem = ''
     current_ability_type = ''
-    current_ability_index = 0
+    current_ability_index_int = -1
+    current_ability_index_str = ''
 
     train_start_pattern = re.compile(r'^\s*<CAbil(?:Warp)?Train\s+id="(AP_[^"]+)">')
     build_start_pattern = re.compile(r'^\s*<CAbilBuild\s+id="(AP_[^"]+)"')
     other_abil_start_pattern = re.compile(r'^\s*<CAbil\w+\s+id="(AP_[^"]+)"[^/]+$')
-    index_start_pattern = re.compile(r'^\s*<InfoArray\s+index="(Build|Train)(\d+)"(?:\s+Unit="(AP_[^"]+)")?')
-    button_pattern = re.compile(r'^\s*<CmdButtonArray (?:index="([^"]+)" )?.*(?:DefaultButtonFace="([^"]+)" )?.*Requirements="(AP_[^"]+)"')
+    index_start_pattern = re.compile(r'^\s*<InfoArray\s+index="(Build|Train|Research|Specialize|Ammo)(\d+)"(?:\s+Unit="(AP_[^"]+)")?')
+    cmd_button_pattern = re.compile(r'^\s*<CmdButtonArray (?:index="([^"]+)" )?.*(?:DefaultButtonFace="([^"]+)" )?.*Requirements="(AP_[^"]+)"')
     abil_end_pattern = re.compile(r'^\s*</CAbil(\w+)>')
     unit_pattern = re.compile(r'^\s*<Unit value="(AP_[^"]+)"/>')
-    default_button_pattern = re.compile(r'^\s*<Button DefaultButtonFace="(AP_[^"]+)" .*Requirements="(AP_[^"]+)"')
-    for line_number, line in enumerate(lines):
+    default_button_pattern = re.compile(r'^\s*<Button DefaultButtonFace="([^"]+)" .*Requirements="(AP_[^"]+)"')
+    for line_number, line in enumerate(lines, start=1):
         if match := re.match(train_start_pattern, line):
             assert not current_ability_type, f"Error on line {line_number}: '{line}'"
             assert not current_ability_stem, f"Error on line {line_number}: '{line}'"
-            current_ability_index = 0
+            current_ability_index_int = 0
+            current_ability_index_str = ''
             current_ability_stem = match.group(1)
             current_ability_type = 'train'
         elif match := re.match(build_start_pattern, line):
             assert not current_ability_type
             assert not current_ability_stem
-            current_ability_index = 0
+            current_ability_index_int = 0
+            current_ability_index_str = ''
             current_ability_stem = match.group(1)
             current_ability_type = 'build'
         elif match := re.match(other_abil_start_pattern, line):
             assert not current_ability_type
             assert not current_ability_stem
-            current_ability_index = 0
+            current_ability_index_int = 0
+            current_ability_index_str = ''
             current_ability_stem = match.group(1)
             current_ability_type = 'other'
         elif match := re.match(index_start_pattern, line):
             assert current_ability_stem
             assert current_ability_type
-            if current_ability_type == 'build':
-                assert match.group(1) == 'Build'
-                if match.group(3) is None:
+            current_ability_index_str = match.group(1) + match.group(2)
+            current_ability_index_int = int(match.group(2)) - 1
+            unit = match.group(3)
+            if unit:
+                unit_to_train_ability.setdefault(unit, [])
+                ability = f'{current_ability_stem},{current_ability_index_int}'
+                ability_long = f'{current_ability_stem},{current_ability_index_str}'
+                if ability in unit_to_train_ability[unit]:
                     continue
-                unit = match.group(3)
-                unit_to_ability.setdefault(unit, [])
-                ability = f'{current_ability_stem},{int(match.group(2)) - 1}'
-                ability_long = f'{current_ability_stem},{match.group(1)}{match.group(2)}'
-                if ability in unit_to_ability[unit]:
-                    continue
-                unit_to_ability[unit].append(ability)
-                unit_to_ability[unit].append(ability_long)
-            elif current_ability_type == 'train':
-                current_ability_index = int(match.group(2)) - 1
+                unit_to_train_ability[unit].append(ability)
+                unit_to_train_ability[unit].append(ability_long)
             # Note(mm): not handling info arrays for 'other' abilities
-        elif match := re.match(button_pattern, line):
+        elif match := re.match(cmd_button_pattern, line):
             assert match.group(1) or match.group(2)
             if match.group(2):
-                requirement_to_button.setdefault(match.group(3), []).append(match.group(2))
+                requirement_to_default_button.setdefault(match.group(3), []).append(match.group(2))
             if match.group(1):
                 if not current_ability_stem: continue
                 assert current_ability_type == 'other'
                 requirement_to_ability.setdefault(match.group(3), []).extend([
                     f'{current_ability_stem},{match.group(1)}',
-                    f'{current_ability_stem},{current_ability_index}',
+                    f'{current_ability_stem},{current_ability_index_int}',
                 ])
-                current_ability_index += 1
+                current_ability_index_int += 1
         elif match := re.match(default_button_pattern, line):
-            requirement_to_button.setdefault(match.group(2), []).append(match.group(1))
+            assert current_ability_stem, f"line {line_number}"
+            assert current_ability_index_int >= 0, f"line {line_number}"
+            requirement_to_default_button.setdefault(match.group(2), []).append(match.group(1))
+            requirement_to_ability.setdefault(match.group(2), []).extend([
+                f"{current_ability_stem},{current_ability_index_int}",
+                f"{current_ability_stem},{current_ability_index_str}",
+            ])
         elif '</InfoArray>' in line and current_ability_type == 'train':
-            current_ability_index = -1
+            current_ability_index_int = -1
+            current_ability_index_str = ''
         elif match := re.match(unit_pattern, line):
             assert current_ability_type == 'train'
             assert current_ability_stem
-            unit_to_ability.setdefault(match.group(1), [])
-            assert current_ability_index >= 0
-            ability = f'{current_ability_stem},{current_ability_index}'
-            ability_long = f'{current_ability_stem},Train{current_ability_index+1}'
-            if ability in unit_to_ability[match.group(1)]:
+            unit_to_train_ability.setdefault(match.group(1), [])
+            assert current_ability_index_int >= 0
+            ability = f'{current_ability_stem},{current_ability_index_int}'
+            ability_long = f'{current_ability_stem},{current_ability_index_str}'
+            if ability in unit_to_train_ability[match.group(1)]:
                 # Mercs, zerglings, scourge
                 continue
-            unit_to_ability[match.group(1)].append(ability)
-            unit_to_ability[match.group(1)].append(ability_long)
+            unit_to_train_ability[match.group(1)].append(ability)
+            unit_to_train_ability[match.group(1)].append(ability_long)
         elif match := re.match(abil_end_pattern, line):
             current_ability_type = ''
             current_ability_stem = ''
-            current_ability_index = 0
-    return unit_to_ability, requirement_to_button, requirement_to_ability
+            current_ability_index_int = -1
+            current_ability_index_str = ''
+    return unit_to_train_ability, requirement_to_default_button, requirement_to_ability
+
 
 def parse_requirement_data(requirement_data_path: str) -> dict[str, List[str]]:
     """requirement -> requirement_node"""
@@ -435,12 +476,13 @@ def parse_requirement_data(requirement_data_path: str) -> dict[str, List[str]]:
             current_req = ''
     return requirement_to_node
 
+
 def parse_combined_requirement_data(requirement_data_path: str, requirement_node_data_path: str) -> dict[str, str]:
     """upgrade -> requirement"""
     with open(requirement_node_data_path, 'r') as fp:
         lines = fp.readlines()
     requirement_node_to_upgrade: dict[str, str] = {}
-    requirement_node_interlink: dict[str, List[str]] = {}
+    requirement_node_interlink: dict[str, list[str]] = {}
     UPGRADE = 'upgrade'
     current_requirement = ()
 
@@ -490,6 +532,7 @@ def parse_combined_requirement_data(requirement_data_path: str, requirement_node
 
     return {upgrade: sorted(reqs) for upgrade, reqs in upgrade_to_requirement.items()}
 
+
 def accessible_nodes(start: str, map: dict[str, list[str]]) -> list[str]:
     result = set([start])
     descendants = map.get(start, [])
@@ -497,12 +540,13 @@ def accessible_nodes(start: str, map: dict[str, list[str]]) -> list[str]:
         result.update(accessible_nodes(descendant, map))
     return result
 
+
 def resolve_item_icon(
     item_name: str,
     item_numbers: dict[str, ItemId],
-    id_to_unlocks: dict[ItemId, List[GalaxyItem]],
-    unit_to_ability: dict[str, List[str]],
-    ability_to_button: dict[str, List[str]],
+    id_to_unlocks: dict[ItemId, list[str]],
+    unit_to_ability: dict[str, list[str]],
+    ability_to_button: dict[str, list[str]],
     button_to_icon: dict[str, str],
     upgrade_to_icon: dict[str, str],
     requirement_to_button: dict[str, set[str]],
@@ -523,54 +567,33 @@ def resolve_item_icon(
             result.update(overrides['pattern_add'][pattern])
     unlocks = id_to_unlocks.get(item, [])
     for unlock in unlocks:
-        if unlock.galaxy_type == 'unit':
-            abilities = unit_to_ability.get(unlock.name)
-            if not abilities:
-                continue
-            buttons = set()
+        # Check if the upgrade direct-links to an icon
+        icon = upgrade_to_icon.get(unlock)
+        if icon:
+            result.add(icon.lower())
+        # Check if a button direct-links to an upgrade
+        icon = button_to_icon.get(unlock)
+        if icon:
+            result.add(icon.lower())
+        # Passives, analyze if a requirement reveals a command-card button
+        requirements = upgrade_to_requirement.get(unlock, [])
+        for requirement in requirements:
+            # Check behaviour icons through validators
+            validator = requirement_to_validator.get(requirement)
+            icon = validator_to_icon.get(validator)
+            if icon:
+                result.add(icon)
+            # Check default ability icons through requirements
+            buttons = sorted(requirement_to_button.get(requirement, []))
+            # Check non-default ability icons through requirements and unit command-cards
+            abilities = sorted(requirement_to_ability.get(requirement, []))
             for ability in abilities:
-                buttons.update(ability_to_button.get(ability, []))
+                buttons.extend(ability_to_button.get(ability, []))
             for button in buttons:
                 icon = button_to_icon.get(button)
                 if icon:
                     result.add(icon.lower())
-        elif unlock.galaxy_type == 'upgrade':
-            # Check if the upgrade direct-links to an icon
-            icon = upgrade_to_icon.get(unlock.name)
-            if icon:
-                result.add(icon.lower())
-            # Check if a button direct-links to an upgrade
-            icon = button_to_icon.get(unlock.name)
-            if icon:
-                result.add(icon.lower())
-            # Passives, analyze if a requirement reveals a command-card button
-            requirements = upgrade_to_requirement.get(unlock.name, [])
-            for requirement in requirements:
-                # Check behaviour icons through validators
-                icon = validator_to_icon.get(requirement_to_validator.get(requirement))
-                if icon:
-                    result.add(icon)
-                # Check default ability icons through requirements
-                buttons = sorted(requirement_to_button.get(requirement, []))
-                # Check non-default ability icons through requirements and unit command-cards
-                abilities = sorted(requirement_to_ability.get(requirement, []))
-                for ability in abilities:
-                    buttons.extend(ability_to_button.get(ability, []))
-                for button in buttons:
-                    icon = button_to_icon.get(button)
-                    if icon:
-                        result.add(icon.lower())
-                    ability_to_button
-        elif unlock.galaxy_type == 'ability':
-            buttons = ability_to_button.get(f'{unlock.name},{unlock.index}', [])
-            if not buttons:
-                buttons = ability_to_button.get(unlock.name, [])
-                print(f'Backup: {unlock.name}')
-
-            for button in buttons:
-                icon = button_to_icon.get(button)
-                if icon:
-                    result.add(icon.lower())
+                ability_to_button
     removals = overrides['remove'].get(item_name, [])
     for pattern in overrides['pattern_remove']:
         if re.match(pattern, item_name):
@@ -595,10 +618,10 @@ def main(paths: Paths):
     item_numbers = get_item_numbers(item_data)
     upgrade_to_icon = parse_upgrade_data(os.path.join(game_data, 'UpgradeData.xml'))
     button_to_icon = parse_button_data(os.path.join(game_data, 'ButtonData.xml'))
-    if liberty_game_data:
-        vanilla_button_icons = parse_button_data(os.path.join(liberty_game_data, 'buttondata.xml'))
-        button_to_icon.update(vanilla_button_icons)
-    id_to_unlocks = parse_galaxy_file(os.path.join(config['mod_files'], 'Mods/ArchipelagoTriggers.SC2Mod/Base.SC2Data/LibABFE498B.galaxy'))
+    # if liberty_game_data:
+    #     vanilla_button_icons = parse_button_data(os.path.join(liberty_game_data, 'buttondata.xml'))
+    #     button_to_icon.update(vanilla_button_icons)
+    id_to_unlocks = parse_galaxy_file(os.path.join(config['mod_files'], 'Mods/ArchipelagoTriggers.SC2Mod/Base.SC2Data/ItemDatabase/AP_Triggers_ItemDatabase.galaxy'))
     unit_to_ability, requirement_to_ability_button, requirement_to_ability = parse_abil_data(os.path.join(game_data, 'AbilData.xml'))
     ability_to_button, requirement_to_button = parse_unit_data(os.path.join(game_data, 'UnitData.xml'))
     upgrade_to_requirement = parse_combined_requirement_data(os.path.join(game_data, 'RequirementData.xml'), os.path.join(game_data, 'RequirementNodeData.xml'))
@@ -625,8 +648,8 @@ def main(paths: Paths):
     }
 
     found = 0
-    locations = {}
-    icon_paths = resolve_item_icon('Burrow Charge (Ultralisk)', **kwargs)
+    locations: dict[str, list[str]] = {}
+    icon_paths = resolve_item_icon('Viking', **kwargs)
     for item_name in item_numbers:
         icon_paths = resolve_item_icon(item_name, **kwargs)
         if icon_paths: found += 1
@@ -643,6 +666,16 @@ def main(paths: Paths):
     with open(paths.icon_paths, 'w') as fp:
         json.dump(result, fp, indent=2)
 
+
 if __name__ == '__main__':
-    main(Paths())
+    paths = Paths()
+    paths.is_beta = True
+    paths.icon_paths = 'data/beta_icon_paths.json'
+    paths.icon_manifest = 'data/beta_icon_manifest.json'
+    paths.item_data = 'data/beta_item_data.json'
+    paths.item_groups = 'data/beta_item_groups.json'
+    paths.mission_data = 'data/beta_mission_data.json'
+    paths.mission_groups = 'data/beta_mission_groups.json'
+
+    main(paths)
 

@@ -1,44 +1,45 @@
-#! /usr/bin/env python3
-import os
-import glob
-import shutil
+"""
+Cleans the config by changing worlds/__init__.py to no longer import unnecessary worlds.
+"""
 
-def clean(verbose: bool = True) -> None:
-    shutil.rmtree('_worlds/__pycache__', ignore_errors=True)
-    worlds = glob.glob('worlds/*')
-    for world in worlds:
-        if os.path.basename(world) in ('_sc2common', 'sc2', '__pycache__', 'alttp', 'generic'):
-            continue
-        if os.path.splitext(world)[1] == '.py':
-            continue
-        if verbose:
-            print(f'Removing {world}')
-        os.rename(world, world.replace('worlds', '_worlds'))
+WORLDS_INIT = 'worlds/__init__.py'
+WEBHOST_CONFIG = 'WebHostLib/__init__.py'
 
-def restore(verbose: bool = True) -> None:
-    worlds = glob.glob('_worlds/*')
-    print("Restoring all worlds")
-    for world in worlds:
-        if os.path.basename(world) == '__pycache__':
-            shutil.rmtree(world)
-            continue
-        if verbose:
-            print(f'Restoring {world}')
-        os.rename(world, world.replace('_worlds', 'worlds'))
+
+def replace_in_file(replace_from: str, replace_to: str, file: str) -> None:
+    with open(file, 'r') as fp:
+        contents = fp.read()
+
+    contents = contents.replace(
+        replace_from,
+        replace_to,
+    )
+    with open(file, 'w') as fp:
+        fp.write(contents)
+
+
+def update_loaded_worlds(restore: bool = False) -> None:
+    print("Updating loaded worlds")
+    source_string = 'if not entry.name.startswith(("_", ".")):'
+    cleaned_string = "if entry.name in ('Archipelago', 'generic', 'sc2', 'wc3'):"
+    if restore:
+        replace_in_file(cleaned_string, source_string, file=WORLDS_INIT)
+    else:
+        replace_in_file(source_string, cleaned_string, file=WORLDS_INIT)
+
+
+def update_webhost(restore: bool = False) -> None:
+    print("Updating webhost port")
+    source_string = 'app.config["PORT"] = 80'
+    cleaned_string = 'app.config["PORT"] = 37777'
+    if restore:
+        replace_in_file(cleaned_string, source_string, file=WEBHOST_CONFIG)
+    else:
+        replace_in_file(source_string, cleaned_string, file=WEBHOST_CONFIG)
+
 
 if __name__ == '__main__':
     import sys
-    mode = 'clean'
-    for arg in sys.argv[1:]:
-        if arg in ('r', 'restore'):
-            mode = 'restore'
-        elif arg in ('c', 'clean'):
-            pass
-        else:
-            print(f"Unknown argument '{arg}'")
-            sys.exit()
-    if mode == 'clean':
-        clean()
-    elif mode == 'restore':
-        restore()
-    print('done')
+    _restoring = '-r' in sys.argv
+    update_loaded_worlds(_restoring)
+    update_webhost(_restoring)

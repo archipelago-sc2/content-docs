@@ -13,7 +13,11 @@ from filepaths import Paths
 if __name__ == '__main__':
     with open('workspace.json', 'r') as fp:
         workspace = json.load(fp)
-    FAST = True
+    if '-h' in sys.argv or '--help' in sys.argv:
+        print("run_all.py [-h] [--full]")
+        print("  --full: runs the full process by deleting old icons and re-converting them")
+        sys.exit()
+    FAST = '--full' not in sys.argv
     paths = Paths()
     paths.is_beta = True
     paths.icon_paths = 'data/beta_icon_paths.json'
@@ -46,7 +50,7 @@ if __name__ == '__main__':
     ], env=env)
     assert not return_code
     if FAST:
-        return_code = subprocess.call([python_binary, '-m', 'scripts.clean', 'r'], env=env, cwd=workspace['ap_files'])
+        return_code = subprocess.call([python_binary, '-m', 'scripts.clean', '-r'], env=env, cwd=workspace['ap_files'])
         assert not return_code
 
     parse_icon_data.main(paths)

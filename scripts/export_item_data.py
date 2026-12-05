@@ -2,7 +2,7 @@
 Add Archipelago to the path for this to import data and print locally
 """
 
-from worlds.sc2.item import item_descriptions, item_groups, item_tables
+from worlds.sc2.item import item_descriptions, item_groups, item_tables, item_mod_ids
 
 if __name__ == '__main__':
     import json
@@ -22,19 +22,20 @@ if __name__ == '__main__':
 
     data = {
         item_name: {
-            "type": item.type.name.replace('_', ' ').title(),
-            "number": item.number,
+            "type": item_mod_ids.item_id_table[item_name].item_type.name,
+            "index": item_mod_ids.item_id_table[item_name].index,
             "race": item.race.name,
-            "classification": item.classification.name,
+            "classification": item.apclass.name,
             "quantity": item.quantity,
             "parent": item.parent,
+            "userclass": item.user_class,
             "description": item_descriptions.item_descriptions[item_name],
         }
         for item_name, item in item_tables.item_table.items()
         if item_name not in item_tables.key_item_table
     }
     key_data = list(item_tables.key_item_table)
-    
+
     item_groups = {
         item_group_name: item_groups.item_name_groups[item_group_name]
         for item_group_name in sorted(item_groups.ItemGroupNames.get_all_group_names())
